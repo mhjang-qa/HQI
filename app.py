@@ -267,6 +267,15 @@ def has_go_hanpass_keyword(value):
     return any(keyword in text for keyword in GO_HANPASS_KEYWORDS)
 
 
+def is_hanpass_feature_label(value):
+    text = normalize_project_name(value)
+    if not text:
+        return False
+    if has_go_hanpass_keyword(text) or extract_semver(text):
+        return False
+    return bool(re.match(r"^\[[^\]]+\]\s*\S+", text))
+
+
 def extract_semver(value):
     match = re.search(r"(?<!\d)(\d+)\.(\d+)(?:\.(\d+))?(?!\d)", value or "")
     if not match:
