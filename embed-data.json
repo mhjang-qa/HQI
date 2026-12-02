@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-07-16T00:50:54.746475+00:00",
+  "generatedAt": "2026-12-02T09:00:31.908180+00:00",
   "source": "stored",
   "projects": [
+    {
+      "id": "41a73fbd-1951-8039-a833-e598123b95dc",
+      "category": "비정기 업데이트",
+      "name": "Santa’s Gift Test Case",
+      "project": "Santa’s Gift",
+      "key": "santasgift",
+      "progress": 0.25,
+      "status": "완료",
+      "date": "",
+      "url": "https://app.notion.com/p/Santa-s-Gift-Test-Case-41a73fbd19518039a833e598123b95dc",
+      "lastEditedTime": "2026-11-20T06:16:00.000Z",
+      "testCaseBase": 332,
+      "executedCases": 90,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "41b73fbd-1951-8010-9b5d-cafbee19abf2",
+          "title": "산타의 선물",
+          "rows": 11,
+          "caseCount": 332,
+          "executedCases": 90
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 0.2711,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 0.4846,
+      "score": 48.5,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:03.894526+00:00"
+    },
     {
       "id": "2ee73fbd-1951-80ea-9ad8-cfbd07f8fc01",
       "category": "정기 업데이트",
@@ -65,7 +101,7 @@
         {
           "id": "30d73fbd-1951-8089-b16d-fd6ba6f68423",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -75,7 +111,7 @@
         {
           "id": "30273fbd-1951-8013-ae61-e1fe8911d474",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -85,7 +121,7 @@
         {
           "id": "2ff73fbd-1951-8030-be1f-e51b51f5a8ec",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -95,7 +131,7 @@
         {
           "id": "2ff73fbd-1951-8092-b235-f51b9b0a51ca",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -105,7 +141,7 @@
         {
           "id": "2ff73fbd-1951-80cf-89a1-f3fb2d486e8a",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -115,7 +151,7 @@
         {
           "id": "2ff73fbd-1951-80c3-b068-d05cb71af344",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "추후 수정 백로그 이관",
           "severity": "Major",
@@ -125,7 +161,7 @@
         {
           "id": "2ff73fbd-1951-802a-8541-e620f687e9fd",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -135,7 +171,7 @@
         {
           "id": "2ff73fbd-1951-8065-9d3f-e98dba7e4e76",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -145,7 +181,7 @@
         {
           "id": "2fe73fbd-1951-808e-803c-d129b2a68952",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "추척 관찰-백로그",
           "severity": "Minor",
@@ -155,7 +191,7 @@
         {
           "id": "2fe73fbd-1951-80d6-bca4-eb1ccab85697",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -165,7 +201,7 @@
         {
           "id": "2fe73fbd-1951-8093-85ff-e8040e6af1bb",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -175,7 +211,7 @@
         {
           "id": "2fe73fbd-1951-80f0-bac1-ead77fb8b96d",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -185,7 +221,7 @@
         {
           "id": "2fe73fbd-1951-807b-aa13-e165ea9b1f52",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -195,7 +231,7 @@
         {
           "id": "2fe73fbd-1951-80ee-8093-efab55380cc3",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -205,7 +241,7 @@
         {
           "id": "2fe73fbd-1951-804b-a063-f0af11a13f54",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "등록 (Registered)",
           "severity": "Major",
@@ -215,7 +251,7 @@
         {
           "id": "2fe73fbd-1951-8075-b675-ec987306360c",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -225,7 +261,7 @@
         {
           "id": "2fe73fbd-1951-80ec-b348-d9be4f2bb280",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -235,7 +271,7 @@
         {
           "id": "2fe73fbd-1951-80be-9856-f7b9757b4d93",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "결함 아님 (Not an issue)",
           "severity": "Minor",
@@ -245,7 +281,7 @@
         {
           "id": "2fe73fbd-1951-80be-ac41-f68d2ba873de",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -255,7 +291,7 @@
         {
           "id": "2fe73fbd-1951-80f2-b49c-ff794fc03054",
           "title": "",
-          "target": "5.18.0",
+          "target": "5.18.0  - (완료)",
           "key": "5180",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -263,7 +299,127 @@
           "url": "https://app.notion.com/p/E-10-2fe73fbd195180f2b49cff794fc03054"
         }
       ],
-      "calculatedAt": "2026-07-16T00:48:31.427313+00:00"
+      "calculatedAt": "2026-12-02T08:59:05.149785+00:00"
+    },
+    {
+      "id": "3f873fbd-1951-807b-b24f-f0c9a71c4768",
+      "category": "비정기 업데이트",
+      "name": "인도네시아 QR 결제 Test Case",
+      "project": "인도네시아 QR 결제",
+      "key": "인도네시아qr결제",
+      "progress": 0.15,
+      "status": "진행 중",
+      "date": "",
+      "url": "https://app.notion.com/p/QR-Test-Case-3f873fbd1951807bb24ff0c9a71c4768",
+      "lastEditedTime": "2026-11-23T00:22:00.000Z",
+      "testCaseBase": 669,
+      "executedCases": 279,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3f873fbd-1951-80ce-8c0a-f0b79196754f",
+          "title": "인도네시아 QR 결제",
+          "rows": 11,
+          "caseCount": 669,
+          "executedCases": 279
+        }
+      ],
+      "bugCount": 8,
+      "fixedCount": 3,
+      "openBugCount": 5,
+      "TPR": 0.4167,
+      "BOR": 0.9713,
+      "BFR": 0.375,
+      "DQS": 0.6732,
+      "HQI": 0.5272,
+      "score": 52.7,
+      "severityCounts": {
+        "Minor": 6,
+        "Major": 2
+      },
+      "issues": [
+        {
+          "id": "42273fbd-1951-8076-a54e-f210533a66a8",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-42273fbd19518076a54ef210533a66a8"
+        },
+        {
+          "id": "42173fbd-1951-8091-9a7f-d57d7a93355b",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-42173fbd195180919a7fd57d7a93355b"
+        },
+        {
+          "id": "41e73fbd-1951-808e-bbd8-efbc91c00ac2",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-41e73fbd1951808ebbd8efbc91c00ac2"
+        },
+        {
+          "id": "41e73fbd-1951-801e-a6f4-d0d5c61cabd5",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-41e73fbd1951801ea6f4d0d5c61cabd5"
+        },
+        {
+          "id": "41e73fbd-1951-8076-a523-fe71ef3c921c",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "개발 완료 (Dev Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-iOS-41e73fbd19518076a523fe71ef3c921c"
+        },
+        {
+          "id": "41d73fbd-1951-80c2-b7ae-dbb41af57ffb",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "개발 완료 (Dev Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-iOS-UI-AOS-41d73fbd195180c2b7aedbb41af57ffb"
+        },
+        {
+          "id": "41d73fbd-1951-8072-9ca8-e1aeb473f957",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "개발 완료 (Dev Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-AOS-KRW-41d73fbd195180729ca8e1aeb473f957"
+        },
+        {
+          "id": "41d73fbd-1951-805c-9897-e8681c6cfbd6",
+          "title": "",
+          "target": "[Hanpass]인도네시아 QR결제",
+          "key": "hanpass인도네시아qr결제",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-41d73fbd1951805c9897e8681c6cfbd6"
+        }
+      ],
+      "calculatedAt": "2026-12-02T09:00:07.853643+00:00"
     },
     {
       "id": "2a973fbd-1951-8058-b6f1-fcfacaf0cad9",
@@ -300,7 +456,7 @@
           "rows": 0,
           "caseCount": 0,
           "executedCases": 0,
-          "error": "HTTP Error 400: Bad Request"
+          "error": "Notion status=400 code=ambiguous_data_source"
         }
       ],
       "bugCount": 35,
@@ -322,7 +478,7 @@
         {
           "id": "2bd73fbd-1951-8044-bbd9-d803c3a83290",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -332,7 +488,7 @@
         {
           "id": "2b973fbd-1951-80c2-8883-e2aa9a6710e2",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "결함 아님 (Not an issue)",
           "severity": "Minor",
@@ -342,7 +498,7 @@
         {
           "id": "2b873fbd-1951-80a2-9c46-c948de4d5107",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -352,7 +508,7 @@
         {
           "id": "2b873fbd-1951-80ad-91f4-deaf3c20ba65",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "결함 아님 (Not an issue)",
           "severity": "개선 의견",
@@ -362,7 +518,7 @@
         {
           "id": "2b873fbd-1951-80ba-ba29-ff25f10aaad0",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "추후 수정 백로그 이관",
           "severity": "개선 의견",
@@ -372,7 +528,7 @@
         {
           "id": "2b873fbd-1951-800b-bf94-d053168d390d",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -382,7 +538,7 @@
         {
           "id": "2b773fbd-1951-8020-b3b3-d378708bd27e",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -392,7 +548,7 @@
         {
           "id": "2b773fbd-1951-8016-b855-fad1d609084d",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -402,7 +558,7 @@
         {
           "id": "2b773fbd-1951-80fb-b516-f69ca0393be3",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "개선 의견",
@@ -412,7 +568,7 @@
         {
           "id": "2b773fbd-1951-808e-ba20-d1bbb1d0e0b5",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -422,7 +578,7 @@
         {
           "id": "2b773fbd-1951-8021-8634-dc1cf8db6e0f",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -432,7 +588,7 @@
         {
           "id": "2b773fbd-1951-8063-b389-c2e4b0deceed",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "추후 수정 백로그 이관",
           "severity": "Major",
@@ -442,7 +598,7 @@
         {
           "id": "2b773fbd-1951-8016-9ab2-ecb9ab3cee6b",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -452,7 +608,7 @@
         {
           "id": "2b773fbd-1951-804c-b131-c02a36b3e206",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "추척 관찰-백로그",
           "severity": "Major",
@@ -462,7 +618,7 @@
         {
           "id": "2b773fbd-1951-80f1-8416-d6079df55f12",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -472,7 +628,7 @@
         {
           "id": "2b773fbd-1951-80cc-98f9-fc87a63f202f",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -482,7 +638,7 @@
         {
           "id": "2b773fbd-1951-80b5-9b53-e8d2d05a81b4",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -492,7 +648,7 @@
         {
           "id": "2b673fbd-1951-80ed-bf58-c95bef286efb",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "개선 의견",
@@ -502,7 +658,7 @@
         {
           "id": "2b673fbd-1951-8043-977f-d0ca2a41a7c2",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "개선 의견",
@@ -512,7 +668,7 @@
         {
           "id": "2b673fbd-1951-8045-aeb4-f2362b027726",
           "title": "",
-          "target": "5.16.0",
+          "target": "5.16.0  - (완료)",
           "key": "5160",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -520,96 +676,377 @@
           "url": "https://app.notion.com/p/AOS-2b673fbd19518045aeb4f2362b027726"
         }
       ],
-      "calculatedAt": "2026-07-16T00:50:06.687579+00:00"
+      "calculatedAt": "2026-12-02T08:59:51.746995+00:00"
     },
     {
-      "id": "39e73fbd-1951-80a6-b59b-f4d099734168",
-      "category": "비정기 업데이트",
-      "name": "[카드] 신규 카드 2종 앱/웹 배포 요청 Test Case",
-      "project": "[카드] 신규 카드 2종 앱/웹 배포 요청",
-      "key": "카드신규카드2종앱웹배포요청",
-      "progress": 0.98,
+      "id": "38873fbd-1951-8034-a945-e51d0690e711",
+      "category": "정기 업데이트",
+      "name": "[카카오뱅크] 해외송금 Test Case",
+      "project": "[카카오뱅크] 해외송금",
+      "key": "카카오뱅크해외송금",
+      "progress": 1.0,
       "status": "진행 중",
-      "date": "2026-07-15",
-      "url": "https://app.notion.com/p/2-Test-Case-39e73fbd195180a6b59bf4d099734168",
-      "lastEditedTime": "2026-07-16T00:17:00.000Z",
-      "testCaseBase": 92,
-      "executedCases": 90,
+      "date": "2026-08-04",
+      "url": "https://app.notion.com/p/Test-Case-38873fbd19518034a945e51d0690e711",
+      "lastEditedTime": "2026-08-31T05:08:00.000Z",
+      "testCaseBase": 3717,
+      "executedCases": 3717,
       "tcCountSource": "notion_child_databases",
       "tcDatabases": [
         {
-          "id": "39e73fbd-1951-806e-987f-d2541229ada8",
-          "title": "Test Case ",
-          "rows": 92,
-          "caseCount": 92,
-          "executedCases": 90
+          "id": "38873fbd-1951-8037-965b-f2402aebc807",
+          "title": "카카오뱅크 해외송금",
+          "rows": 4,
+          "caseCount": 3717,
+          "executedCases": 3717
         }
       ],
-      "bugCount": 5,
-      "fixedCount": 1,
-      "openBugCount": 2,
-      "TPR": 0.98,
-      "BOR": 0.9444,
-      "BFR": 0.2,
-      "DQS": 0.5722,
-      "HQI": 0.6972,
-      "score": 69.7,
+      "bugCount": 121,
+      "fixedCount": 14,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 0.9674,
+      "BFR": 0.1157,
+      "DQS": 0.5416,
+      "HQI": 0.6758,
+      "score": 67.6,
       "severityCounts": {
-        "Minor": 5
+        "Major": 59,
+        "Minor": 61,
+        "Critical": 1
       },
       "issues": [
         {
-          "id": "39e73fbd-1951-80ad-be69-d1481bbd6d21",
+          "id": "3d673fbd-1951-8060-b261-ec6ead8ea0d8",
           "title": "",
-          "target": "[카드]신규카드-2종",
-          "key": "카드신규카드2종",
-          "status": "추후 수정 백로그 이관",
-          "severity": "Minor",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "완료 (Done)",
+          "severity": "Major",
           "priority": "보통",
-          "url": "https://app.notion.com/p/39e73fbd195180adbe69d1481bbd6d21"
+          "url": "https://app.notion.com/p/3d673fbd19518060b261ec6ead8ea0d8"
         },
         {
-          "id": "39e73fbd-1951-804b-bf3e-f1f5e405dd8d",
+          "id": "3d673fbd-1951-80cc-a88e-d2df5c31a6fb",
           "title": "",
-          "target": "[카드]신규카드-2종",
-          "key": "카드신규카드2종",
-          "status": "결함 재발생 (Reopen)",
-          "severity": "Minor",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "완료 (Done)",
+          "severity": "Major",
           "priority": "보통",
-          "url": "https://app.notion.com/p/39e73fbd1951804bbf3ef1f5e405dd8d"
+          "url": "https://app.notion.com/p/1-3d673fbd195180cca88ed2df5c31a6fb"
         },
         {
-          "id": "39e73fbd-1951-800b-b533-fdc09b35184d",
+          "id": "3d573fbd-1951-80e4-a549-dd1879abd782",
           "title": "",
-          "target": "[카드]신규카드-2종",
-          "key": "카드신규카드2종",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
           "priority": "보통",
-          "url": "https://app.notion.com/p/39e73fbd1951800bb533fdc09b35184d"
+          "url": "https://app.notion.com/p/PIN-3d573fbd195180e4a549dd1879abd782"
         },
         {
-          "id": "39e73fbd-1951-80b7-9457-d88b6d5bedd6",
+          "id": "3d473fbd-1951-804e-98a3-e2a9deda8581",
           "title": "",
-          "target": "[카드]신규카드-2종",
-          "key": "카드신규카드2종",
-          "status": "결함 재발생 (Reopen)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/1-39e73fbd195180b79457d88b6d5bedd6"
-        },
-        {
-          "id": "39e73fbd-1951-806c-bd96-c7fceda5debb",
-          "title": "",
-          "target": "[카드]신규카드-2종",
-          "key": "카드신규카드2종",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
           "priority": "보통",
-          "url": "https://app.notion.com/p/2-39e73fbd1951806cbd96c7fceda5debb"
+          "url": "https://app.notion.com/p/3d473fbd1951804e98a3e2a9deda8581"
+        },
+        {
+          "id": "3bc73fbd-1951-8069-8bbe-d7d465ca330c",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180698bbed7d465ca330c"
+        },
+        {
+          "id": "3bc73fbd-1951-8018-9833-eb0a0868c79e",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180189833eb0a0868c79e"
+        },
+        {
+          "id": "3bc73fbd-1951-8064-9ed2-ded6d65a90c8",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180649ed2ded6d65a90c8"
+        },
+        {
+          "id": "3bc73fbd-1951-80bb-b646-ede94a331730",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "추척 관찰-백로그",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180bbb646ede94a331730"
+        },
+        {
+          "id": "3bc73fbd-1951-80fa-894d-f0c771c46417",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180fa894df0c771c46417"
+        },
+        {
+          "id": "3bc73fbd-1951-80f8-a4ba-c13b0037c810",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180f8a4bac13b0037c810"
+        },
+        {
+          "id": "3bc73fbd-1951-8074-99e0-d6ae3c1a3777",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BS-3bc73fbd1951807499e0d6ae3c1a3777"
+        },
+        {
+          "id": "3bc73fbd-1951-8076-b819-f608e0d1f9e2",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd19518076b819f608e0d1f9e2"
+        },
+        {
+          "id": "3bc73fbd-1951-8078-8b6b-d3ff3c28fa00",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bc73fbd195180788b6bd3ff3c28fa00"
+        },
+        {
+          "id": "3bb73fbd-1951-80eb-a6e5-d8c98f446f40",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bb73fbd195180eba6e5d8c98f446f40"
+        },
+        {
+          "id": "3bb73fbd-1951-80a5-94b1-cc371083c50c",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bb73fbd195180a594b1cc371083c50c"
+        },
+        {
+          "id": "3bb73fbd-1951-8055-b8a3-f31f50391b53",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bb73fbd19518055b8a3f31f50391b53"
+        },
+        {
+          "id": "3bb73fbd-1951-8074-b753-e9ea920f4dc3",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/PIN-PIN-3bb73fbd19518074b753e9ea920f4dc3"
+        },
+        {
+          "id": "3bb73fbd-1951-80d5-a971-fe88b360fee4",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bb73fbd195180d5a971fe88b360fee4"
+        },
+        {
+          "id": "3bb73fbd-1951-80bd-a91c-d9871512673e",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3bb73fbd195180bda91cd9871512673e"
+        },
+        {
+          "id": "3bb73fbd-1951-80dc-b858-ea010c421a0f",
+          "title": "",
+          "target": "[카카오뱅크]해외송금",
+          "key": "카카오뱅크해외송금",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/PIN-1-3bb73fbd195180dcb858ea010c421a0f"
         }
       ],
-      "calculatedAt": "2026-07-16T00:50:26.030983+00:00"
+      "calculatedAt": "2026-12-02T08:58:44.905819+00:00"
+    },
+    {
+      "id": "2fc73fbd-1951-8007-97fe-c5174b72d1c6",
+      "category": "정기 업데이트",
+      "name": "대출 비교 테스트 케이스",
+      "project": "대출 비교",
+      "key": "대출비교",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-02-06",
+      "url": "https://app.notion.com/p/2fc73fbd1951800797fec5174b72d1c6",
+      "lastEditedTime": "2026-10-14T04:20:00.000Z",
+      "testCaseBase": 810,
+      "executedCases": 744,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "2f473fbd-1951-80e5-923f-f027ca4fd02f",
+          "title": "대출 비교 테스트 TestCase",
+          "rows": 6,
+          "caseCount": 810,
+          "executedCases": 744
+        },
+        {
+          "id": "2fc73fbd-1951-809e-812f-fe5ba624e25c",
+          "title": "Untitled",
+          "rows": 0,
+          "caseCount": 0,
+          "executedCases": 0,
+          "error": "Notion status=200 code=missing_data_source"
+        }
+      ],
+      "bugCount": 8,
+      "fixedCount": 1,
+      "openBugCount": 5,
+      "TPR": 0.919,
+      "BOR": 0.9892,
+      "BFR": 0.125,
+      "DQS": 0.5571,
+      "HQI": 0.6816,
+      "score": 68.2,
+      "severityCounts": {
+        "Major": 2,
+        "Minor": 5,
+        "Critical": 1
+      },
+      "issues": [
+        {
+          "id": "42a73fbd-1951-81d8-9da5-c5215e6f8ff3",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/42a73fbd195181d89da5c5215e6f8ff3"
+        },
+        {
+          "id": "42a73fbd-1951-8107-8d2e-e7172d32ba90",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HPF-42a73fbd195181078d2ee7172d32ba90"
+        },
+        {
+          "id": "42a73fbd-1951-8146-8c48-d183078d598c",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/42a73fbd195181468c48d183078d598c"
+        },
+        {
+          "id": "42973fbd-1951-8137-a188-e14f1672e56e",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "결함 아님 (Not an issue)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BO-42973fbd19518137a188e14f1672e56e"
+        },
+        {
+          "id": "42973fbd-1951-8121-b68d-e965e45a893b",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "등록 (Registered)",
+          "severity": "Critical",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/1-42973fbd19518121b68de965e45a893b"
+        },
+        {
+          "id": "42973fbd-1951-814a-9e62-fdf00556a398",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/Bottom-Sheet-42973fbd1951814a9e62fdf00556a398"
+        },
+        {
+          "id": "42973fbd-1951-811b-a291-d8e21e6d7e74",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/42973fbd1951811ba291d8e21e6d7e74"
+        },
+        {
+          "id": "42973fbd-1951-811f-9c61-d33bb8ef3bd8",
+          "title": "",
+          "target": "[Hanpass]대출비교",
+          "key": "hanpass대출비교",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/42973fbd1951811f9c61d33bb8ef3bd8"
+        }
+      ],
+      "calculatedAt": "2026-12-02T08:59:01.578415+00:00"
     },
     {
       "id": "37273fbd-1951-8011-bce2-cf5ae90c5fdc",
@@ -673,7 +1110,7 @@
         {
           "id": "38a73fbd-1951-803d-b0a9-e8f354476956",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -683,7 +1120,7 @@
         {
           "id": "38a73fbd-1951-80c9-a271-ea70fe8e5af4",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -693,7 +1130,7 @@
         {
           "id": "38a73fbd-1951-8014-88fb-ca244e631a7b",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -703,7 +1140,7 @@
         {
           "id": "38a73fbd-1951-80a3-b5d3-e31e0b702d05",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -713,7 +1150,7 @@
         {
           "id": "38a73fbd-1951-80b5-b635-cc4790c7600b",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -723,7 +1160,7 @@
         {
           "id": "37973fbd-1951-80a9-afde-d21b001adb2c",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -733,7 +1170,7 @@
         {
           "id": "37673fbd-1951-80cd-8d51-e830a90f66e6",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -743,7 +1180,7 @@
         {
           "id": "37673fbd-1951-804a-98d2-c23c89cc68f7",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -753,7 +1190,7 @@
         {
           "id": "37673fbd-1951-80da-a2f4-fee09a289877",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -763,7 +1200,7 @@
         {
           "id": "37673fbd-1951-80c4-a0ca-cca0e3a664c0",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -773,7 +1210,7 @@
         {
           "id": "37673fbd-1951-8002-ba22-e524964c6e0f",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -783,7 +1220,7 @@
         {
           "id": "37673fbd-1951-809c-a995-ffd7d2d505a8",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -793,7 +1230,7 @@
         {
           "id": "37673fbd-1951-8032-ba5c-dbe9ce9c010d",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -803,7 +1240,7 @@
         {
           "id": "37673fbd-1951-80b4-b587-f0afd59217b1",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -813,7 +1250,7 @@
         {
           "id": "37673fbd-1951-8054-9e3f-e6d11949be89",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -823,7 +1260,7 @@
         {
           "id": "37673fbd-1951-800f-a25f-ddc5aed4b016",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -833,7 +1270,7 @@
         {
           "id": "37673fbd-1951-8002-8721-f177ffc31413",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -843,7 +1280,7 @@
         {
           "id": "37673fbd-1951-804d-83ad-ce23dcf79f52",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Major",
@@ -853,7 +1290,7 @@
         {
           "id": "37573fbd-1951-8088-9e86-fe845ec31b06",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -863,7 +1300,7 @@
         {
           "id": "37573fbd-1951-8010-b56a-c41adc6f53e2",
           "title": "",
-          "target": "5.22.1-타발(9pay)",
+          "target": "5.22.1-타발(9pay)  - (완료)",
           "key": "5221",
           "status": "QA 검증 -회귀 (QA Verification)",
           "severity": "Minor",
@@ -871,7 +1308,7 @@
           "url": "https://app.notion.com/p/_9PAY-BS-KST-37573fbd19518010b56ac41adc6f53e2"
         }
       ],
-      "calculatedAt": "2026-07-16T00:50:51.008917+00:00"
+      "calculatedAt": "2026-12-02T09:00:29.853970+00:00"
     },
     {
       "id": "32c73fbd-1951-80a0-bc84-cd803d395f31",
@@ -914,7 +1351,7 @@
         {
           "id": "33773fbd-1951-8070-a244-c815ec149e20",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -924,7 +1361,7 @@
         {
           "id": "33773fbd-1951-8063-9bf3-ec462e9e9538",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -934,7 +1371,7 @@
         {
           "id": "33773fbd-1951-801a-b30c-d352fac6a650",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -944,7 +1381,7 @@
         {
           "id": "33773fbd-1951-8051-83e9-d6d9c6ab3765",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -954,7 +1391,7 @@
         {
           "id": "33773fbd-1951-80ed-950f-e58b91201d3a",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -964,7 +1401,7 @@
         {
           "id": "33773fbd-1951-80a8-b416-cc6318824dfc",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -974,7 +1411,7 @@
         {
           "id": "33773fbd-1951-808e-a1cb-f5fd8990cafb",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -984,7 +1421,7 @@
         {
           "id": "33773fbd-1951-80b4-81e8-e156497cb1ad",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -994,7 +1431,7 @@
         {
           "id": "33773fbd-1951-80ac-96bf-df79377e9fcb",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1004,7 +1441,7 @@
         {
           "id": "33773fbd-1951-8013-bf57-fb0459945955",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1014,7 +1451,7 @@
         {
           "id": "33773fbd-1951-80af-ac9f-fcf5353f3c22",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1024,7 +1461,7 @@
         {
           "id": "33773fbd-1951-8010-8184-dde637f13979",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "추후 수정 백로그 이관",
           "severity": "Minor",
@@ -1034,7 +1471,7 @@
         {
           "id": "33673fbd-1951-8070-9bf2-c554cd72140f",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1044,7 +1481,7 @@
         {
           "id": "33673fbd-1951-802f-a903-e5c12ec14ad1",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1054,7 +1491,7 @@
         {
           "id": "33673fbd-1951-8067-b517-d38bd302faaa",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1064,7 +1501,7 @@
         {
           "id": "33673fbd-1951-80bc-b0f4-ff0bc86abc21",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1074,7 +1511,7 @@
         {
           "id": "33673fbd-1951-80f2-922c-da2eb2ef1a2e",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1084,7 +1521,7 @@
         {
           "id": "33673fbd-1951-8061-9eda-e1c08ba86438",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1094,7 +1531,7 @@
         {
           "id": "33673fbd-1951-80ad-8ed9-f6fe7abe30bf",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1104,7 +1541,7 @@
         {
           "id": "33673fbd-1951-80d8-982f-c6c3dcf864d6",
           "title": "",
-          "target": "5.20.0",
+          "target": "5.20.0  - (완료)",
           "key": "5200",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1112,7 +1549,7 @@
           "url": "https://app.notion.com/p/AOS-Placeholder-iOS-33673fbd195180d8982fc6c3dcf864d6"
         }
       ],
-      "calculatedAt": "2026-07-16T00:48:03.298955+00:00"
+      "calculatedAt": "2026-12-02T08:58:51.906999+00:00"
     },
     {
       "id": "38a73fbd-1951-80e9-9be1-e04890e072af",
@@ -1154,7 +1591,7 @@
         {
           "id": "36f73fbd-1951-80f9-8f1f-f157ef2c5545",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1164,7 +1601,7 @@
         {
           "id": "36e73fbd-1951-8068-a6e2-f96c083258b3",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1174,7 +1611,7 @@
         {
           "id": "36e73fbd-1951-80da-8770-c5b57d6ee9ad",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1184,7 +1621,7 @@
         {
           "id": "36e73fbd-1951-80fb-82d9-ff4185b124ec",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1194,7 +1631,7 @@
         {
           "id": "36e73fbd-1951-80ff-912e-fef824ac5617",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1204,7 +1641,7 @@
         {
           "id": "36e73fbd-1951-8030-906e-f034b43889d2",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1214,7 +1651,7 @@
         {
           "id": "36e73fbd-1951-8082-9e9c-c3ae6cee3f09",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1224,7 +1661,7 @@
         {
           "id": "36e73fbd-1951-80f7-8362-c1940da2c5b4",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1234,7 +1671,7 @@
         {
           "id": "35a73fbd-1951-80c3-a76e-fac7960739b8",
           "title": "",
-          "target": "5.22.0",
+          "target": "5.22.0  - (완료)",
           "key": "5220",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1242,7 +1679,7 @@
           "url": "https://app.notion.com/p/QR-35a73fbd195180c3a76efac7960739b8"
         }
       ],
-      "calculatedAt": "2026-07-16T00:50:43.881488+00:00"
+      "calculatedAt": "2026-12-02T09:00:26.525421+00:00"
     },
     {
       "id": "30373fbd-1951-80e7-8766-c38fb4b0466f",
@@ -1305,7 +1742,7 @@
         {
           "id": "31373fbd-1951-8071-8a54-fbbb31ab26cb",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1315,7 +1752,7 @@
         {
           "id": "31373fbd-1951-806d-890c-d6fad63d161c",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1325,7 +1762,7 @@
         {
           "id": "31373fbd-1951-80ff-8172-f2a41bddd07e",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "추후 수정 백로그 이관",
           "severity": "Minor",
@@ -1335,7 +1772,7 @@
         {
           "id": "31273fbd-1951-80e8-ac93-e7dd82a53943",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1345,7 +1782,7 @@
         {
           "id": "31273fbd-1951-805b-9496-fccb91bd7f2f",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1355,7 +1792,7 @@
         {
           "id": "31273fbd-1951-8053-adb4-f8b640ccaebe",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1365,7 +1802,7 @@
         {
           "id": "31273fbd-1951-8022-b400-e97185272fee",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1375,7 +1812,7 @@
         {
           "id": "31273fbd-1951-8082-b55b-f109e564dc4b",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1385,7 +1822,7 @@
         {
           "id": "31173fbd-1951-8098-94a9-c6e4ee4091f5",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1395,7 +1832,7 @@
         {
           "id": "31073fbd-1951-807c-86ba-f718dbaf2706",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1405,7 +1842,7 @@
         {
           "id": "31073fbd-1951-8048-af20-de96ab41fca4",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1415,7 +1852,7 @@
         {
           "id": "31073fbd-1951-807b-aa48-fb57986711bc",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1425,7 +1862,7 @@
         {
           "id": "31073fbd-1951-8011-81f5-c943fda5cde3",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1435,7 +1872,7 @@
         {
           "id": "31073fbd-1951-80de-ab77-e1dbaff464b7",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1445,7 +1882,7 @@
         {
           "id": "31073fbd-1951-8004-bd9a-cafc0a5bfaeb",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1455,7 +1892,7 @@
         {
           "id": "31073fbd-1951-8010-b16c-ecf4d4ee2bc9",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1465,7 +1902,7 @@
         {
           "id": "31073fbd-1951-802a-a818-d6a544afbcaf",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1475,7 +1912,7 @@
         {
           "id": "31073fbd-1951-80dd-a10f-c87f4b031b6b",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1485,7 +1922,7 @@
         {
           "id": "31073fbd-1951-8048-abbe-c2fbe0f5f82d",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1495,7 +1932,7 @@
         {
           "id": "2f773fbd-1951-804b-860f-cbe69bd83838",
           "title": "",
-          "target": "5.19.0",
+          "target": "5.19.0  - (완료)",
           "key": "5190",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1503,51 +1940,50 @@
           "url": "https://app.notion.com/p/iOS-2f773fbd1951804b860fcbe69bd83838"
         }
       ],
-      "calculatedAt": "2026-07-16T00:48:19.595793+00:00"
+      "calculatedAt": "2026-12-02T08:58:59.494035+00:00"
     },
     {
-      "id": "2fc73fbd-1951-8007-97fe-c5174b72d1c6",
-      "category": "정기 업데이트",
-      "name": "대출 비교 테스트 케이스",
-      "project": "대출 비교",
-      "key": "대출비교",
-      "progress": 1.0,
-      "status": "완료",
-      "date": "2026-02-06",
-      "url": "https://app.notion.com/p/2fc73fbd1951800797fec5174b72d1c6",
-      "lastEditedTime": "2026-03-04T02:15:00.000Z",
-      "testCaseBase": 810,
-      "executedCases": 744,
+      "id": "40173fbd-1951-805a-b30f-d9d8ca284fa2",
+      "category": "비정기 업데이트",
+      "name": "카드 신청 페이지 리뉴얼 Test Case",
+      "project": "카드 신청 페이지 리뉴얼",
+      "key": "카드신청페이지리뉴얼",
+      "progress": 0.3,
+      "status": "진행 중",
+      "date": "",
+      "url": "https://app.notion.com/p/Test-Case-40173fbd1951805ab30fd9d8ca284fa2",
+      "lastEditedTime": "2026-12-01T02:19:00.000Z",
+      "testCaseBase": 3976,
+      "executedCases": 3773,
       "tcCountSource": "notion_child_databases",
       "tcDatabases": [
         {
-          "id": "2f473fbd-1951-80e5-923f-f027ca4fd02f",
-          "title": "대출 비교 테스트 TestCase",
-          "rows": 6,
-          "caseCount": 810,
-          "executedCases": 744
+          "id": "40173fbd-1951-80e2-a1ba-d1ae0a1b11f5",
+          "title": "카드 신청 페이지 리뉴얼 - 카드신청/카드관리(APP)",
+          "rows": 4,
+          "caseCount": 1375,
+          "executedCases": 1260
         },
         {
-          "id": "2fc73fbd-1951-809e-812f-fe5ba624e25c",
-          "title": "Untitled",
-          "rows": 0,
-          "caseCount": 0,
-          "executedCases": 0,
-          "error": "HTTP Error 400: Bad Request"
+          "id": "40173fbd-1951-8067-aa8b-f5989a698f1d",
+          "title": "한패스 카드 어드민(BO)",
+          "rows": 8,
+          "caseCount": 2601,
+          "executedCases": 2512
         }
       ],
       "bugCount": 0,
       "fixedCount": 0,
       "openBugCount": 0,
-      "TPR": 0.919,
+      "TPR": 0.9489,
       "BOR": 1.0,
       "BFR": 1.0,
       "DQS": 1.0,
-      "HQI": 0.9427,
-      "score": 94.3,
+      "HQI": 0.9639,
+      "score": 96.4,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:48:22.451799+00:00"
+      "calculatedAt": "2026-12-02T09:00:06.887986+00:00"
     },
     {
       "id": "33673fbd-1951-804e-9ae7-fc659890082c",
@@ -1591,7 +2027,7 @@
         {
           "id": "36873fbd-1951-804b-99ec-c017407d7d76",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1601,7 +2037,7 @@
         {
           "id": "36873fbd-1951-80fb-81c7-d22e679a0dab",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1611,7 +2047,7 @@
         {
           "id": "36873fbd-1951-809c-8a41-fa006f849883",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1621,7 +2057,7 @@
         {
           "id": "36873fbd-1951-802c-9e78-f1c93c65dfba",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1631,7 +2067,7 @@
         {
           "id": "36873fbd-1951-803f-bc39-d2ffead7a4c7",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1641,7 +2077,7 @@
         {
           "id": "36573fbd-1951-8004-8996-dbc893a6d119",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1651,7 +2087,7 @@
         {
           "id": "36573fbd-1951-8000-ae7e-c285c49c7f14",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1661,7 +2097,7 @@
         {
           "id": "36573fbd-1951-8006-90c3-cd1cd688beaf",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1671,7 +2107,7 @@
         {
           "id": "36573fbd-1951-80aa-bcd1-d6bfbd256030",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1681,7 +2117,7 @@
         {
           "id": "36473fbd-1951-80d6-aae4-c33f12f97ccd",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1691,7 +2127,7 @@
         {
           "id": "35d73fbd-1951-807c-9c58-e943c06e0908",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1701,7 +2137,7 @@
         {
           "id": "35d73fbd-1951-80dc-9d5e-f82591e37204",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1711,7 +2147,7 @@
         {
           "id": "35d73fbd-1951-8075-9435-d1ef0eff03ee",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1721,7 +2157,7 @@
         {
           "id": "35d73fbd-1951-8022-9fa1-f0d5b2bebbe7",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1731,7 +2167,7 @@
         {
           "id": "35d73fbd-1951-8086-82b3-c0997189b44c",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1741,7 +2177,7 @@
         {
           "id": "35a73fbd-1951-8016-a4d3-f1788624e39f",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1751,7 +2187,7 @@
         {
           "id": "35a73fbd-1951-80ff-a65d-f2dc6d99bd5e",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "개선 의견",
@@ -1761,7 +2197,7 @@
         {
           "id": "35a73fbd-1951-8014-b25d-c4bd3c261273",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -1771,7 +2207,7 @@
         {
           "id": "35a73fbd-1951-8098-995d-f458c2550d82",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -1781,7 +2217,7 @@
         {
           "id": "35a73fbd-1951-80ba-8952-cd8be8c0a3a5",
           "title": "",
-          "target": "5.21.0",
+          "target": "5.21.0  - (완료)",
           "key": "5210",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -1789,7 +2225,248 @@
           "url": "https://app.notion.com/p/35a73fbd195180ba8952cd8be8c0a3a5"
         }
       ],
-      "calculatedAt": "2026-07-16T00:47:57.864098+00:00"
+      "calculatedAt": "2026-12-02T08:58:49.974888+00:00"
+    },
+    {
+      "id": "41773fbd-1951-803c-9d9d-f04ca9ff005b",
+      "category": "비정기 업데이트",
+      "name": "v6.0.6 테스트 케이스",
+      "project": "v6.0.6",
+      "key": "606",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "",
+      "url": "https://app.notion.com/p/v6-0-6-41773fbd1951803c9d9df04ca9ff005b",
+      "lastEditedTime": "2026-11-17T01:04:00.000Z",
+      "testCaseBase": 1233,
+      "executedCases": 1233,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "41773fbd-1951-8024-b264-f0f972c15323",
+          "title": "v6.0.6",
+          "rows": 3,
+          "caseCount": 1233,
+          "executedCases": 1233
+        }
+      ],
+      "bugCount": 59,
+      "fixedCount": 58,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 0.9521,
+      "BFR": 0.9831,
+      "DQS": 0.9676,
+      "HQI": 0.9771,
+      "score": 97.7,
+      "severityCounts": {
+        "Minor": 30,
+        "Major": 28,
+        "Critical": 1
+      },
+      "issues": [
+        {
+          "id": "41a73fbd-1951-80de-8a03-f430c1b1a70a",
+          "title": "",
+          "target": "6.0.6-(완료)",
+          "key": "606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/iOS-41a73fbd195180de8a03f430c1b1a70a"
+        },
+        {
+          "id": "41a73fbd-1951-805e-9617-ed69cfb6e1b1",
+          "title": "",
+          "target": "6.0.6-(완료)",
+          "key": "606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-41a73fbd1951805e9617ed69cfb6e1b1"
+        },
+        {
+          "id": "41a73fbd-1951-8083-b900-eed9ba905db5",
+          "title": "",
+          "target": "6.0.6-(완료)",
+          "key": "606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-41a73fbd19518083b900eed9ba905db5"
+        },
+        {
+          "id": "41773fbd-1951-8020-9274-ff941db81e31",
+          "title": "",
+          "target": "6.0.6-(완료)",
+          "key": "606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-41773fbd195180209274ff941db81e31"
+        },
+        {
+          "id": "38b73fbd-1951-803f-a576-f4121b951c50",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/38b73fbd1951803fa576f4121b951c50"
+        },
+        {
+          "id": "38a73fbd-1951-80b9-9ada-d8a1ab79d8aa",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/38a73fbd195180b99adad8a1ab79d8aa"
+        },
+        {
+          "id": "38973fbd-1951-80f9-9375-df9a4bdaa6c2",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/iOS-38973fbd195180f99375df9a4bdaa6c2"
+        },
+        {
+          "id": "38873fbd-1951-80d8-83d4-f54f5f5612f0",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/iOS-38873fbd195180d883d4f54f5f5612f0"
+        },
+        {
+          "id": "38473fbd-1951-8017-a64e-da24ddd9a240",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/38473fbd19518017a64eda24ddd9a240"
+        },
+        {
+          "id": "38473fbd-1951-804b-844a-d45ef451643f",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-38473fbd1951804b844ad45ef451643f"
+        },
+        {
+          "id": "38373fbd-1951-803a-9883-dd3c21a13537",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/PIN-38373fbd1951803a9883dd3c21a13537"
+        },
+        {
+          "id": "38373fbd-1951-8061-b416-ffbb87c84881",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/38373fbd19518061b416ffbb87c84881"
+        },
+        {
+          "id": "38273fbd-1951-805a-8585-c2232969b67d",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/iOS-38273fbd1951805a8585c2232969b67d"
+        },
+        {
+          "id": "38273fbd-1951-80f7-b599-d3599d49479f",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/QR-QR-38273fbd195180f7b599d3599d49479f"
+        },
+        {
+          "id": "38273fbd-1951-80dc-8b6f-ce85f6cb767d",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/38273fbd195180dc8b6fce85f6cb767d"
+        },
+        {
+          "id": "38273fbd-1951-80de-abb9-f5d0a1267f49",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BI-BI-38273fbd195180deabb9f5d0a1267f49"
+        },
+        {
+          "id": "38273fbd-1951-8087-b8f7-d8223a556911",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BI-38273fbd19518087b8f7d8223a556911"
+        },
+        {
+          "id": "38273fbd-1951-8063-8168-d9d885eb7952",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BI-38273fbd195180638168d9d885eb7952"
+        },
+        {
+          "id": "38273fbd-1951-80b0-8f3b-e59cb6184e60",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BI-38273fbd195180b08f3be59cb6184e60"
+        },
+        {
+          "id": "38273fbd-1951-8018-a6f4-cec057f849fd",
+          "title": "",
+          "target": "[G.H]v1.0.2-26.06  - (완료)",
+          "key": "gohanpassv1022606",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BI-38273fbd19518018a6f4cec057f849fd"
+        }
+      ],
+      "calculatedAt": "2026-12-02T09:00:05.067546+00:00"
     },
     {
       "id": "34473fbd-1951-8047-b5e6-fa06deb781fd",
@@ -1825,7 +2502,7 @@
       "score": 97.8,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:50:54.738864+00:00"
+      "calculatedAt": "2026-12-02T09:00:31.902822+00:00"
     },
     {
       "id": "2ca73fbd-1951-80d8-bfa7-c6355e8e7f2e",
@@ -2305,13 +2982,13 @@
         "Major": 26,
         "개선 의견": 3,
         "Critical": 9,
-        "기획 문의": 2
+        "미지정": 2
       },
       "issues": [
         {
           "id": "2fe73fbd-1951-8009-b927-e57663276410",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "결함 아님 (Not an issue)",
           "severity": "Minor",
@@ -2321,7 +2998,7 @@
         {
           "id": "2e273fbd-1951-80b3-add5-c073d815fc7d",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2331,7 +3008,7 @@
         {
           "id": "2e173fbd-1951-80f6-af65-ddc3dfe95224",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "추후 수정 백로그 이관",
           "severity": "Minor",
@@ -2341,7 +3018,7 @@
         {
           "id": "2e173fbd-1951-806a-b4e3-fca9d206d6fa",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "추후 수정 백로그 이관",
           "severity": "개선 의견",
@@ -2351,7 +3028,7 @@
         {
           "id": "2df73fbd-1951-800c-8c31-f0bfa5e14eb5",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "추후 수정 백로그 이관",
           "severity": "Critical",
@@ -2361,7 +3038,7 @@
         {
           "id": "2df73fbd-1951-80dd-81bc-d1ed4c9b10c1",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2371,7 +3048,7 @@
         {
           "id": "2dd73fbd-1951-8020-9447-e300d5d51be4",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2381,7 +3058,7 @@
         {
           "id": "2dd73fbd-1951-8048-b26f-c3802225bf05",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2391,7 +3068,7 @@
         {
           "id": "2dd73fbd-1951-802c-95df-ff49b0ffd145",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "추후 수정 백로그 이관",
           "severity": "Major",
@@ -2401,7 +3078,7 @@
         {
           "id": "2dd73fbd-1951-805a-9995-f75d4c128891",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2411,7 +3088,7 @@
         {
           "id": "2dc73fbd-1951-8094-851e-e8360861748e",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2421,7 +3098,7 @@
         {
           "id": "2dc73fbd-1951-802a-9246-f6a9fb475d91",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "추후 수정 백로그 이관",
           "severity": "개선 의견",
@@ -2431,7 +3108,7 @@
         {
           "id": "2dc73fbd-1951-80ff-8449-f39b1f135f80",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2441,7 +3118,7 @@
         {
           "id": "2dc73fbd-1951-80c4-b77f-ff24bc9d4690",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2451,7 +3128,7 @@
         {
           "id": "2dc73fbd-1951-80e9-a6f8-c952d3db473e",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2461,7 +3138,7 @@
         {
           "id": "2dc73fbd-1951-802f-9661-c5dcfb9e0efb",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "추후 수정 백로그 이관",
           "severity": "Major",
@@ -2471,7 +3148,7 @@
         {
           "id": "2dc73fbd-1951-80af-be0b-c5bbacebab71",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2481,7 +3158,7 @@
         {
           "id": "2dc73fbd-1951-8076-b842-db3d528de1bb",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2491,7 +3168,7 @@
         {
           "id": "2dc73fbd-1951-806d-bd36-ce3af68c7469",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Critical",
@@ -2501,7 +3178,7 @@
         {
           "id": "2dc73fbd-1951-8027-9098-f793e1f70d65",
           "title": "",
-          "target": "5.17.0",
+          "target": "5.17.0  - (완료)",
           "key": "5170",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2509,7 +3186,43 @@
           "url": "https://app.notion.com/p/2dc73fbd195180279098f793e1f70d65"
         }
       ],
-      "calculatedAt": "2026-07-16T00:50:03.097822+00:00"
+      "calculatedAt": "2026-12-02T08:59:50.359971+00:00"
+    },
+    {
+      "id": "40873fbd-1951-8025-803c-da7542739a49",
+      "category": "비정기 업데이트",
+      "name": "티머니 SDK 연동 신규개발 Test Case",
+      "project": "티머니 SDK 연동 신규개발",
+      "key": "티머니sdk연동신규개발",
+      "progress": 0.0,
+      "status": "진행 중",
+      "date": "",
+      "url": "https://app.notion.com/p/SDK-Test-Case-40873fbd19518025803cda7542739a49",
+      "lastEditedTime": "2026-11-17T01:43:00.000Z",
+      "testCaseBase": 232,
+      "executedCases": 226,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "40873fbd-1951-80c2-be99-ca580ec87ce0",
+          "title": "티머니 교통카드 충전",
+          "rows": 8,
+          "caseCount": 232,
+          "executedCases": 226
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 0.9741,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 0.9817,
+      "score": 98.2,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:05.873855+00:00"
     },
     {
       "id": "36c73fbd-1951-80c2-aaf2-cf31f285e92e",
@@ -2534,24 +3247,64 @@
           "executedCases": 573
         }
       ],
-      "bugCount": 22,
-      "fixedCount": 22,
+      "bugCount": 26,
+      "fixedCount": 26,
       "openBugCount": 0,
       "TPR": 1.0,
-      "BOR": 0.9616,
+      "BOR": 0.9546,
       "BFR": 1.0,
-      "DQS": 0.9808,
-      "HQI": 0.9864,
-      "score": 98.6,
+      "DQS": 0.9773,
+      "HQI": 0.984,
+      "score": 98.4,
       "severityCounts": {
-        "Major": 7,
-        "Minor": 15
+        "Minor": 19,
+        "Major": 7
       },
       "issues": [
         {
+          "id": "39e73fbd-1951-804b-bf3e-f1f5e405dd8d",
+          "title": "",
+          "target": "5.23.0  - (완료)",
+          "key": "5230",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/39e73fbd1951804bbf3ef1f5e405dd8d"
+        },
+        {
+          "id": "39e73fbd-1951-800b-b533-fdc09b35184d",
+          "title": "",
+          "target": "5.23.0  - (완료)",
+          "key": "5230",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/39e73fbd1951800bb533fdc09b35184d"
+        },
+        {
+          "id": "39e73fbd-1951-80b7-9457-d88b6d5bedd6",
+          "title": "",
+          "target": "5.23.0  - (완료)",
+          "key": "5230",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/1-39e73fbd195180b79457d88b6d5bedd6"
+        },
+        {
+          "id": "39e73fbd-1951-806c-bd96-c7fceda5debb",
+          "title": "",
+          "target": "5.23.0  - (완료)",
+          "key": "5230",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/2-39e73fbd1951806cbd96c7fceda5debb"
+        },
+        {
           "id": "39273fbd-1951-80ba-9235-f5952689e8a7",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2561,7 +3314,7 @@
         {
           "id": "39173fbd-1951-80dd-9dc2-fb4b84253b63",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2571,7 +3324,7 @@
         {
           "id": "39173fbd-1951-80f2-aaea-eed566e7bca2",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2581,7 +3334,7 @@
         {
           "id": "39073fbd-1951-8056-9263-c796899dee08",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2591,7 +3344,7 @@
         {
           "id": "39073fbd-1951-8011-97d8-ffe1566eed21",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2601,7 +3354,7 @@
         {
           "id": "39073fbd-1951-807a-8818-fe510fce895c",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2611,7 +3364,7 @@
         {
           "id": "39073fbd-1951-809b-960d-cc6609aed196",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2621,7 +3374,7 @@
         {
           "id": "38f73fbd-1951-808d-aed2-dce138e46b35",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2631,7 +3384,7 @@
         {
           "id": "38f73fbd-1951-801a-9f1e-ff42bca599a8",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2641,7 +3394,7 @@
         {
           "id": "38f73fbd-1951-803f-9af7-f93313705c3c",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2651,7 +3404,7 @@
         {
           "id": "38f73fbd-1951-8014-a8da-c42b58f441ed",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2661,7 +3414,7 @@
         {
           "id": "38f73fbd-1951-80e8-9234-d288f5d8bc76",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2671,7 +3424,7 @@
         {
           "id": "38f73fbd-1951-8033-b7cc-d979dbf3e435",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2681,7 +3434,7 @@
         {
           "id": "38f73fbd-1951-803a-bafa-c0cb5c2c9d2d",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
@@ -2691,7 +3444,7 @@
         {
           "id": "38f73fbd-1951-80a7-9ec2-cb3cd1fabe2f",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Minor",
@@ -2701,185 +3454,299 @@
         {
           "id": "38f73fbd-1951-8012-adba-f717f595af08",
           "title": "",
-          "target": "5.23.0",
+          "target": "5.23.0  - (완료)",
           "key": "5230",
           "status": "완료 (Done)",
           "severity": "Major",
           "priority": "보통",
           "url": "https://app.notion.com/p/38f73fbd19518012adbaf717f595af08"
-        },
-        {
-          "id": "38f73fbd-1951-805d-bef8-db14201b5f3c",
-          "title": "",
-          "target": "5.23.0",
-          "key": "5230",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/VISALOAN-iOS-38f73fbd1951805dbef8db14201b5f3c"
-        },
-        {
-          "id": "38e73fbd-1951-80d0-bde5-fcbacc89220d",
-          "title": "",
-          "target": "5.23.0",
-          "key": "5230",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/38e73fbd195180d0bde5fcbacc89220d"
-        },
-        {
-          "id": "38e73fbd-1951-805a-9b3a-d5432cc9c400",
-          "title": "",
-          "target": "5.23.0",
-          "key": "5230",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/38e73fbd1951805a9b3ad5432cc9c400"
-        },
-        {
-          "id": "38b73fbd-1951-8046-bc1d-eebe6faa1f0a",
-          "title": "",
-          "target": "5.23.0",
-          "key": "5230",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/38b73fbd19518046bc1deebe6faa1f0a"
         }
       ],
-      "calculatedAt": "2026-07-16T00:47:49.174633+00:00"
+      "calculatedAt": "2026-12-02T08:58:46.589008+00:00"
     },
     {
-      "id": "36473fbd-1951-80f2-b3f7-dd6e3fc88bf2",
+      "id": "38a73fbd-1951-803d-88dc-f7e991c80a60",
       "category": "정기 업데이트",
-      "name": "5.22.0 테스트 케이스",
-      "project": "5.22.0",
-      "key": "5220",
+      "name": "[콕뱅크]NH농협 x Hanpass Test Case",
+      "project": "[콕뱅크]NH농협 x Hanpass",
+      "key": "콕뱅크nh농협xhanpass",
       "progress": 1.0,
       "status": "완료",
-      "date": "2026-05-28",
-      "url": "https://app.notion.com/p/5-22-0-36473fbd195180f2b3f7dd6e3fc88bf2",
-      "lastEditedTime": "2026-06-01T05:11:00.000Z",
-      "testCaseBase": 410,
-      "executedCases": 410,
+      "date": "2026-08-31",
+      "url": "https://app.notion.com/p/NH-x-Hanpass-Test-Case-38a73fbd1951803d88dcf7e991c80a60",
+      "lastEditedTime": "2026-09-09T07:49:00.000Z",
+      "testCaseBase": 5473,
+      "executedCases": 5396,
       "tcCountSource": "notion_child_databases",
       "tcDatabases": [
         {
-          "id": "36473fbd-1951-8057-ab74-c2a682d6bcd4",
-          "title": "5.22.0 Test Case",
-          "rows": 5,
-          "caseCount": 410,
-          "executedCases": 410
+          "id": "38a73fbd-1951-80a3-b9f5-fd553aab2098",
+          "title": "콕뱅크",
+          "rows": 7,
+          "caseCount": 5449,
+          "executedCases": 5372
+        },
+        {
+          "id": "3d673fbd-1951-80f0-93d9-eebce8754adf",
+          "title": "CBT-외국인 Checklist",
+          "rows": 24,
+          "caseCount": 24,
+          "executedCases": 24
         }
       ],
-      "bugCount": 9,
-      "fixedCount": 9,
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 0.9859,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 0.9901,
+      "score": 99.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T08:58:44.320581+00:00"
+    },
+    {
+      "id": "39473fbd-1951-8004-9244-f704f3c6a0be",
+      "category": "정기 업데이트",
+      "name": "5.24.0 테스트 케이스",
+      "project": "5.24.0",
+      "key": "5240",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-07-27",
+      "url": "https://app.notion.com/p/5-24-0-39473fbd195180049244f704f3c6a0be",
+      "lastEditedTime": "2026-08-03T08:37:00.000Z",
+      "testCaseBase": 1850,
+      "executedCases": 1850,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3a573fbd-1951-8073-92c8-ebd78780c1b6",
+          "title": "5.24.0 Test Case",
+          "rows": 6,
+          "caseCount": 1850,
+          "executedCases": 1850
+        }
+      ],
+      "bugCount": 20,
+      "fixedCount": 20,
       "openBugCount": 0,
       "TPR": 1.0,
-      "BOR": 0.978,
+      "BOR": 0.9892,
       "BFR": 1.0,
-      "DQS": 0.989,
-      "HQI": 0.9922,
-      "score": 99.2,
+      "DQS": 0.9946,
+      "HQI": 0.9962,
+      "score": 99.6,
       "severityCounts": {
-        "Minor": 7,
-        "Major": 2
+        "Major": 9,
+        "Minor": 10,
+        "Critical": 1
       },
       "issues": [
         {
-          "id": "36f73fbd-1951-80f9-8f1f-f157ef2c5545",
+          "id": "3ae73fbd-1951-80e8-90d8-e4a36956407e",
           "title": "",
-          "target": "5.22.0",
-          "key": "5220",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/36f73fbd195180f98f1ff157ef2c5545"
-        },
-        {
-          "id": "36e73fbd-1951-8068-a6e2-f96c083258b3",
-          "title": "",
-          "target": "5.22.0",
-          "key": "5220",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
           "status": "완료 (Done)",
           "severity": "Major",
           "priority": "보통",
-          "url": "https://app.notion.com/p/iOS-36e73fbd19518068a6e2f96c083258b3"
+          "url": "https://app.notion.com/p/HC-400-3ae73fbd195180e890d8e4a36956407e"
         },
         {
-          "id": "36e73fbd-1951-80da-8770-c5b57d6ee9ad",
+          "id": "3ae73fbd-1951-8033-ab5a-f927b98072ed",
           "title": "",
-          "target": "5.22.0",
-          "key": "5220",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/iOS-BS-36e73fbd195180da8770c5b57d6ee9ad"
-        },
-        {
-          "id": "36e73fbd-1951-80fb-82d9-ff4185b124ec",
-          "title": "",
-          "target": "5.22.0",
-          "key": "5220",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/ATM-36e73fbd195180fb82d9ff4185b124ec"
-        },
-        {
-          "id": "36e73fbd-1951-80ff-912e-fef824ac5617",
-          "title": "",
-          "target": "5.22.0",
-          "key": "5220",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AOS-BS-x-36e73fbd195180ff912efef824ac5617"
-        },
-        {
-          "id": "36e73fbd-1951-8030-906e-f034b43889d2",
-          "title": "",
-          "target": "5.22.0",
-          "key": "5220",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AOS-36e73fbd19518030906ef034b43889d2"
-        },
-        {
-          "id": "36e73fbd-1951-8082-9e9c-c3ae6cee3f09",
-          "title": "",
-          "target": "5.22.0",
-          "key": "5220",
-          "status": "완료 (Done)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/iOS-36e73fbd195180829e9cc3ae6cee3f09"
-        },
-        {
-          "id": "36e73fbd-1951-80f7-8362-c1940da2c5b4",
-          "title": "",
-          "target": "5.22.0",
-          "key": "5220",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
           "status": "완료 (Done)",
           "severity": "Major",
           "priority": "보통",
-          "url": "https://app.notion.com/p/iOS-36e73fbd195180f78362c1940da2c5b4"
+          "url": "https://app.notion.com/p/HC-3ae73fbd19518033ab5af927b98072ed"
         },
         {
-          "id": "35a73fbd-1951-80c3-a76e-fac7960739b8",
+          "id": "3ad73fbd-1951-803c-9461-e36e4015f026",
           "title": "",
-          "target": "5.22.0",
-          "key": "5220",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/VALIDATION-3ad73fbd1951803c9461e36e4015f026"
+        },
+        {
+          "id": "3ad73fbd-1951-806c-b121-dce2e49eddcc",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
           "status": "완료 (Done)",
           "severity": "Minor",
           "priority": "보통",
-          "url": "https://app.notion.com/p/QR-35a73fbd195180c3a76efac7960739b8"
+          "url": "https://app.notion.com/p/VENTAJA-AOS-3ad73fbd1951806cb121dce2e49eddcc"
+        },
+        {
+          "id": "3ad73fbd-1951-80a7-a1a9-ec336e4cf94c",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/VENTAJA-AOS-iOS-3ad73fbd195180a7a1a9ec336e4cf94c"
+        },
+        {
+          "id": "3ad73fbd-1951-80fe-811a-cc9dbab81016",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/VISALOAN-1-1-3ad73fbd195180fe811acc9dbab81016"
+        },
+        {
+          "id": "3ac73fbd-1951-80c8-bd3e-d2ef679fa6e1",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/VENTAJA-3ac73fbd195180c8bd3ed2ef679fa6e1"
+        },
+        {
+          "id": "3ac73fbd-1951-802a-917d-ca67551357a7",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/VENTAJA-iOS-3ac73fbd1951802a917dca67551357a7"
+        },
+        {
+          "id": "3ac73fbd-1951-8017-8ed7-fa53d7ba2d66",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Critical",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/VENTAJA-3ac73fbd195180178ed7fa53d7ba2d66"
+        },
+        {
+          "id": "3ac73fbd-1951-8002-a290-f5d163ea9c0c",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BO-3ac73fbd19518002a290f5d163ea9c0c"
+        },
+        {
+          "id": "3ac73fbd-1951-8014-ab4f-c055997dcf8d",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/BO-3ac73fbd19518014ab4fc055997dcf8d"
+        },
+        {
+          "id": "3ab73fbd-1951-8041-afe6-f5e90d9250d1",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3ab73fbd19518041afe6f5e90d9250d1"
+        },
+        {
+          "id": "3ab73fbd-1951-8043-b75e-fe51608e2672",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3ab73fbd19518043b75efe51608e2672"
+        },
+        {
+          "id": "3ab73fbd-1951-802b-9e7c-c93fda44b83c",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-AOS-3ab73fbd1951802b9e7cc93fda44b83c"
+        },
+        {
+          "id": "3aa73fbd-1951-80b6-9db3-c72de6d9ac4a",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3aa73fbd195180b69db3c72de6d9ac4a"
+        },
+        {
+          "id": "3aa73fbd-1951-80ee-9ce7-ede507c590ba",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3aa73fbd195180ee9ce7ede507c590ba"
+        },
+        {
+          "id": "3aa73fbd-1951-8005-841e-eac4af223110",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3aa73fbd19518005841eeac4af223110"
+        },
+        {
+          "id": "3aa73fbd-1951-80d5-8734-d5e99fa22b63",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3aa73fbd195180d58734d5e99fa22b63"
+        },
+        {
+          "id": "3aa73fbd-1951-80f2-8a77-e00f5b0ece05",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/HC-3aa73fbd195180f28a77e00f5b0ece05"
+        },
+        {
+          "id": "3a573fbd-1951-8025-b24b-ff9030e29d0c",
+          "title": "",
+          "target": "5.24.0  - (완료)",
+          "key": "5240",
+          "status": "완료 (Done)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/3a573fbd19518025b24bff9030e29d0c"
         }
       ],
-      "calculatedAt": "2026-07-16T00:47:53.330883+00:00"
+      "calculatedAt": "2026-12-02T08:58:43.171918+00:00"
     },
     {
       "id": "38073fbd-1951-803e-a1a4-ef7903e18b3c",
@@ -2915,7 +3782,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:50:44.850019+00:00"
+      "calculatedAt": "2026-12-02T09:00:26.980472+00:00"
     },
     {
       "id": "39573fbd-1951-8001-951f-d4250cba8b03",
@@ -2927,9 +3794,9 @@
       "status": "완료",
       "date": "2026-07-06",
       "url": "https://app.notion.com/p/Field-Test-SDK-Test-Case-39573fbd19518001951fd4250cba8b03",
-      "lastEditedTime": "2026-07-10T05:31:00.000Z",
-      "testCaseBase": 137,
-      "executedCases": 137,
+      "lastEditedTime": "2026-07-24T00:55:00.000Z",
+      "testCaseBase": 135,
+      "executedCases": 135,
       "tcCountSource": "notion_child_databases",
       "tcDatabases": [
         {
@@ -2959,13 +3826,6 @@
           "rows": 4,
           "caseCount": 4,
           "executedCases": 4
-        },
-        {
-          "id": "39773fbd-1951-80f2-9429-d582fc95a3f8",
-          "title": "Field Test Result",
-          "rows": 2,
-          "caseCount": 2,
-          "executedCases": 2
         }
       ],
       "bugCount": 0,
@@ -2979,57 +3839,29 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:50:42.998477+00:00"
+      "calculatedAt": "2026-12-02T09:00:25.719861+00:00"
     },
     {
-      "id": "39873fbd-1951-8056-805e-c425629a1b4b",
+      "id": "39d73fbd-1951-80a7-bf46-f887eb7bae9b",
       "category": "비정기 업데이트",
-      "name": "[GoHanpass] 무기명 회원 신분증 대기/거절 상태 시 무기명 서비스 이용제한 해제 Test Case",
-      "project": "[GoHanpass] 무기명 회원 신분증 대기/거절 상태 시 무기명 서비스 이용제한 해제",
-      "key": "gohanpassgohanpass무기명회원신분증대기거절상태시무기명서비스이용제한해제",
+      "name": "[비정기][AOS]App 강제 업데이트 요청 TC",
+      "project": "[비정기][AOS]App 강제 업데이트 요청 TC",
+      "key": "비정기aosapp강제업데이트요청tc",
       "progress": 1.0,
       "status": "완료",
-      "date": "2026-07-13",
-      "url": "https://app.notion.com/p/GoHanpass-Test-Case-39873fbd19518056805ec425629a1b4b",
-      "lastEditedTime": "2026-07-15T04:34:00.000Z",
-      "testCaseBase": 2657,
-      "executedCases": 2657,
+      "date": "2026-07-20",
+      "url": "https://app.notion.com/p/AOS-App-TC-39d73fbd195180a7bf46f887eb7bae9b",
+      "lastEditedTime": "2026-07-22T00:22:00.000Z",
+      "testCaseBase": 19,
+      "executedCases": 19,
       "tcCountSource": "notion_child_databases",
       "tcDatabases": [
         {
-          "id": "39873fbd-1951-800f-bec3-f40a4e8c324e",
-          "title": "무기명 서비스 이용제한 해제",
-          "rows": 118,
-          "caseCount": 118,
-          "executedCases": 118
-        },
-        {
-          "id": "39873fbd-1951-80ca-8e77-ed52af19e9f7",
-          "title": "회원가입 Flow",
-          "rows": 12,
-          "caseCount": 974,
-          "executedCases": 974
-        },
-        {
-          "id": "39873fbd-1951-80ad-976a-d1cdd303b071",
-          "title": "기명 전환(추가인증) Flow",
-          "rows": 14,
-          "caseCount": 1253,
-          "executedCases": 1253
-        },
-        {
-          "id": "39873fbd-1951-8059-a74e-f09bca294d43",
-          "title": "신분증 인증 (기명회원 전환)",
-          "rows": 12,
-          "caseCount": 127,
-          "executedCases": 127
-        },
-        {
-          "id": "39873fbd-1951-8027-b436-f629f910285b",
-          "title": " 회원가입 (무기명) ",
+          "id": "39d73fbd-1951-80ea-a276-fdf7c6b5c8fe",
+          "title": "[비정기][AOS]App 강제 업데이트 요청",
           "rows": 19,
-          "caseCount": 185,
-          "executedCases": 185
+          "caseCount": 19,
+          "executedCases": 19
         }
       ],
       "bugCount": 0,
@@ -3043,7 +3875,280 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:50:31.629378+00:00"
+      "calculatedAt": "2026-12-02T09:00:20.465787+00:00"
+    },
+    {
+      "id": "39e73fbd-1951-80a6-b59b-f4d099734168",
+      "category": "비정기 업데이트",
+      "name": "[카드] 신규 카드 2종 앱/웹 배포 요청 Test Case",
+      "project": "[카드] 신규 카드 2종 앱/웹 배포 요청",
+      "key": "카드신규카드2종앱웹배포요청",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-07-15",
+      "url": "https://app.notion.com/p/2-Test-Case-39e73fbd195180a6b59bf4d099734168",
+      "lastEditedTime": "2026-07-16T04:58:00.000Z",
+      "testCaseBase": 92,
+      "executedCases": 92,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "39e73fbd-1951-806e-987f-d2541229ada8",
+          "title": "Test Case ",
+          "rows": 92,
+          "caseCount": 92,
+          "executedCases": 92
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:19.217773+00:00"
+    },
+    {
+      "id": "3a473fbd-1951-80a5-ae59-cd5cbe5ad571",
+      "category": "비정기 업데이트",
+      "name": "[비정기]방글라데시 / 즐겨찾기 기획 수정 Test Case",
+      "project": "[비정기]방글라데시 / 즐겨찾기 기획 수정",
+      "key": "비정기방글라데시즐겨찾기기획수정",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-07-22",
+      "url": "https://app.notion.com/p/Test-Case-3a473fbd195180a5ae59cd5cbe5ad571",
+      "lastEditedTime": "2026-10-13T02:41:00.000Z",
+      "testCaseBase": 616,
+      "executedCases": 616,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3a473fbd-1951-801a-a1c9-f9b94adb48f9",
+          "title": "방글라데시 송금",
+          "rows": 8,
+          "caseCount": 616,
+          "executedCases": 616
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:17.762118+00:00"
+    },
+    {
+      "id": "3b873fbd-1951-8071-9df7-ece48d9b6749",
+      "category": "비정기 업데이트",
+      "name": "[비정기][혜택] 포인트 2배 이벤트 로직 적용 및 내역 표기 요청 Test Case",
+      "project": "[비정기][혜택] 포인트 2배 이벤트 로직 적용 및 내역 표기 요청",
+      "key": "비정기혜택포인트2배이벤트로직적용및내역표기요청",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-08-13",
+      "url": "https://app.notion.com/p/2-Test-Case-3b873fbd195180719df7ece48d9b6749",
+      "lastEditedTime": "2026-08-31T05:20:00.000Z",
+      "testCaseBase": 50,
+      "executedCases": 50,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3b873fbd-1951-8025-b74d-d33fc28043c7",
+          "title": "[비정기][혜택] 포인트 2배 이벤트 로직 적용 및 내역 표기 요청 Test Case",
+          "rows": 50,
+          "caseCount": 50,
+          "executedCases": 50
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:16.696703+00:00"
+    },
+    {
+      "id": "3c573fbd-1951-8039-986d-e12757b5ce96",
+      "category": "비정기 업데이트",
+      "name": "[긴급][비정기]회원 비밀번호 찾기_점유인증 추가 Test Case",
+      "project": "[긴급][비정기]회원 비밀번호 찾기_점유인증 추가",
+      "key": "긴급비정기회원비밀번호찾기점유인증추가",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-08-25",
+      "url": "https://app.notion.com/p/_-Test-Case-3c573fbd19518039986de12757b5ce96",
+      "lastEditedTime": "2026-08-26T04:08:00.000Z",
+      "testCaseBase": 625,
+      "executedCases": 625,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3c573fbd-1951-8042-92e2-cc47a403d63a",
+          "title": "Test Case",
+          "rows": 13,
+          "caseCount": 625,
+          "executedCases": 625
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:15.891249+00:00"
+    },
+    {
+      "id": "3c873fbd-1951-806c-a6b1-e401e92674e7",
+      "category": "비정기 업데이트",
+      "name": "[긴급][비정기][APP]충전대기금 관련 문구 변경 TC",
+      "project": "[긴급][비정기][APP]충전대기금 관련 문구 변경 TC",
+      "key": "긴급비정기app충전대기금관련문구변경tc",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-08-26",
+      "url": "https://app.notion.com/p/APP-TC-3c873fbd1951806ca6b1e401e92674e7",
+      "lastEditedTime": "2026-08-26T05:00:00.000Z",
+      "testCaseBase": 23,
+      "executedCases": 23,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3c873fbd-1951-8064-abf3-daaba9e636e9",
+          "title": "[APP]충전대기금 관련 문구 변경 TC",
+          "rows": 23,
+          "caseCount": 23,
+          "executedCases": 23
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:14.924632+00:00"
+    },
+    {
+      "id": "3cd73fbd-1951-8042-933e-c482cca53bc7",
+      "category": "비정기 업데이트",
+      "name": "[포인트] 해외송금 미션 중단 및 건강미션&게임 2배 포인트 상시 적용 요청 TC",
+      "project": "[포인트] 해외송금 미션 중단 및 건강미션&게임 2배 포인트 상시 적용 요청 TC",
+      "key": "포인트해외송금미션중단및건강미션게임2배포인트상시적용요청tc",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-09-01",
+      "url": "https://app.notion.com/p/2-TC-3cd73fbd19518042933ec482cca53bc7",
+      "lastEditedTime": "2026-09-01T00:44:00.000Z",
+      "testCaseBase": 14,
+      "executedCases": 14,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "3cd73fbd-1951-804f-9ff4-c7c0314ad24d",
+          "title": "[포인트] 해외송금 미션 중단 및 건강미션&게임 2배 포인트 상시 적용 요청 TC",
+          "rows": 14,
+          "caseCount": 14,
+          "executedCases": 14
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:14.393159+00:00"
+    },
+    {
+      "id": "3dc73fbd-1951-80a2-8464-f6e8eb30c4ac",
+      "category": "비정기 업데이트",
+      "name": "[비정기] 교통카드 충전 SDK 변경(운영) - Test Case",
+      "project": "[비정기] 교통카드 충전 SDK 변경(운영) -",
+      "key": "비정기교통카드충전sdk변경운영",
+      "progress": 1.0,
+      "status": "완료",
+      "date": "2026-09-15",
+      "url": "https://app.notion.com/p/SDK-Test-Case-3dc73fbd195180a28464f6e8eb30c4ac",
+      "lastEditedTime": "2026-10-14T04:20:00.000Z",
+      "testCaseBase": 135,
+      "executedCases": 135,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "8b473fbd-1951-831e-9bd9-81c5482639fc",
+          "title": "[Hanpass] 교통카드 충전 SDK 변경_체크리스트 ",
+          "rows": 74,
+          "caseCount": 74,
+          "executedCases": 74
+        },
+        {
+          "id": "b6673fbd-1951-8368-99c3-81694900e403",
+          "title": "[Hanpass] 제/개정 이력",
+          "rows": 4,
+          "caseCount": 4,
+          "executedCases": 4
+        },
+        {
+          "id": "0ba73fbd-1951-83b2-8243-8148ca3a32e3",
+          "title": "[Go.Hanpass] 교통카드 충전 SDK 변경_체크리스트",
+          "rows": 53,
+          "caseCount": 53,
+          "executedCases": 53
+        },
+        {
+          "id": "a6b73fbd-1951-825c-9fbc-01300b17a0e3",
+          "title": "[Go.Hanpass] 제/개정 이력",
+          "rows": 4,
+          "caseCount": 4,
+          "executedCases": 4
+        }
+      ],
+      "bugCount": 0,
+      "fixedCount": 0,
+      "openBugCount": 0,
+      "TPR": 1.0,
+      "BOR": 1.0,
+      "BFR": 1.0,
+      "DQS": 1.0,
+      "HQI": 1.0,
+      "score": 100.0,
+      "severityCounts": {},
+      "issues": [],
+      "calculatedAt": "2026-12-02T09:00:13.475763+00:00"
     },
     {
       "id": "2a073fbd-1951-807b-9f31-cf70707cf43d",
@@ -3240,7 +4345,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:50:24.536048+00:00"
+      "calculatedAt": "2026-12-02T09:00:03.000354+00:00"
     },
     {
       "id": "2ee73fbd-1951-802a-9b1e-cc35d83dce4d",
@@ -3283,35 +4388,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:48:28.160449+00:00"
-    },
-    {
-      "id": "30c73fbd-1951-8029-9cb7-c185c74e98ba",
-      "category": "정기 업데이트",
-      "name": "Go.hanpass 통테 시나리오",
-      "project": "[G.H]통테 시나리오",
-      "key": "gohanpass통테시나리오",
-      "progress": 1.0,
-      "status": "완료",
-      "date": "",
-      "url": "https://app.notion.com/p/Go-hanpass-30c73fbd195180299cb7c185c74e98ba",
-      "lastEditedTime": "2026-05-26T05:45:00.000Z",
-      "testCaseBase": 0,
-      "executedCases": 0,
-      "tcCountSource": "none",
-      "tcDatabases": [],
-      "bugCount": 0,
-      "fixedCount": 0,
-      "openBugCount": 0,
-      "TPR": 1.0,
-      "BOR": 1.0,
-      "BFR": 1.0,
-      "DQS": 1.0,
-      "HQI": 1.0,
-      "score": 100.0,
-      "severityCounts": {},
-      "issues": [],
-      "calculatedAt": "2026-07-16T00:48:12.905956+00:00"
+      "calculatedAt": "2026-12-02T08:59:03.359251+00:00"
     },
     {
       "id": "31b73fbd-1951-804b-aedf-df64d29c7307",
@@ -3389,57 +4466,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-07-16T00:48:06.837571+00:00"
-    },
-    {
-      "id": "37273fbd-1951-8024-9855-cf7d377e5744",
-      "category": "정기 업데이트",
-      "name": "동일 실명확인번호 재가입 3회 시도 시 가입 차단 Test Case",
-      "project": "동일 실명확인번호 재가입 3회 시도 시 가입 차단",
-      "key": "동일실명확인번호재가입3회시도시가입차단",
-      "progress": 1.0,
-      "status": "완료",
-      "date": "2026-06-02",
-      "url": "https://app.notion.com/p/3-Test-Case-37273fbd195180249855cf7d377e5744",
-      "lastEditedTime": "2026-06-05T00:50:00.000Z",
-      "testCaseBase": 52,
-      "executedCases": 52,
-      "tcCountSource": "notion_child_databases",
-      "tcDatabases": [
-        {
-          "id": "37273fbd-1951-80f3-a8d4-e57b84c626cf",
-          "title": "Test Case_1",
-          "rows": 10,
-          "caseCount": 10,
-          "executedCases": 10
-        },
-        {
-          "id": "37273fbd-1951-8096-a222-e4940596b36c",
-          "title": "Test Case_2",
-          "rows": 7,
-          "caseCount": 7,
-          "executedCases": 7
-        },
-        {
-          "id": "37273fbd-1951-8016-90eb-e54eb1e07c92",
-          "title": "Test Case_3",
-          "rows": 35,
-          "caseCount": 35,
-          "executedCases": 35
-        }
-      ],
-      "bugCount": 0,
-      "fixedCount": 0,
-      "openBugCount": 0,
-      "TPR": 1.0,
-      "BOR": 1.0,
-      "BFR": 1.0,
-      "DQS": 1.0,
-      "HQI": 1.0,
-      "score": 100.0,
-      "severityCounts": {},
-      "issues": [],
-      "calculatedAt": "2026-06-05T06:08:23.966234+00:00"
+      "calculatedAt": "2026-12-02T08:58:55.002429+00:00"
     }
   ],
   "regularTrend": [
@@ -3498,31 +4525,38 @@
       "executedCases": 1300
     },
     {
-      "project": "5.22.0",
-      "score": 99.2,
-      "TPR": 1.0,
-      "DQS": 0.989,
-      "bugCount": 9,
-      "testCaseBase": 410,
-      "executedCases": 410
-    },
-    {
       "project": "5.23.0",
-      "score": 98.6,
+      "score": 98.4,
       "TPR": 1.0,
-      "DQS": 0.9808,
-      "bugCount": 22,
+      "DQS": 0.9773,
+      "bugCount": 26,
       "testCaseBase": 573,
       "executedCases": 573
+    },
+    {
+      "project": "5.24.0",
+      "score": 99.6,
+      "TPR": 1.0,
+      "DQS": 0.9946,
+      "bugCount": 20,
+      "testCaseBase": 1850,
+      "executedCases": 1850
     }
   ],
   "summary": {
-    "projectCount": 21,
-    "issueCount": 508,
-    "testCaseCount": 9642,
-    "executedCaseCount": 9457,
-    "averageScore": 90.5,
-    "lowestScore": 52.3,
+    "projectCount": 32,
+    "issueCount": 714,
+    "testCaseCount": 25485,
+    "executedCaseCount": 24384,
+    "averageScore": 89.5,
+    "lowestScore": 48.5,
     "highestScore": 100.0
+  },
+  "sync": {
+    "status": "partial",
+    "updatedCount": 32,
+    "errorCount": 1,
+    "retainedCount": 0,
+    "unavailableCount": 1
   }
 }
