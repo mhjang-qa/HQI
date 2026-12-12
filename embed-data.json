@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:54:47.811192+00:00",
+  "generatedAt": "2026-12-12T01:50:56.490548+00:00",
   "source": "stored",
   "projects": [
     {
@@ -13,8 +13,8 @@
       "date": "",
       "url": "https://app.notion.com/p/Hanpass-AU-42973fbd195180db998ac2931bfc714a",
       "lastEditedTime": "2026-12-10T04:41:00.000Z",
-      "testCaseBase": 2077,
-      "executedCases": 190,
+      "testCaseBase": 2024,
+      "executedCases": 351,
       "tcCountSource": "notion_child_databases",
       "tcDatabases": [
         {
@@ -35,8 +35,8 @@
           "id": "42b73fbd-1951-8010-8991-c4f13df85c0a",
           "title": "AU BO - 회원 관리",
           "rows": 13,
-          "caseCount": 445,
-          "executedCases": 128
+          "caseCount": 392,
+          "executedCases": 289
         },
         {
           "id": "42b73fbd-1951-80ba-abe0-cbf9f9876462",
@@ -60,20 +60,70 @@
           "executedCases": 0
         }
       ],
-      "bugCount": 28,
-      "fixedCount": 5,
-      "openBugCount": 23,
-      "TPR": 0.0915,
-      "BOR": 0.8526,
-      "BFR": 0.1786,
-      "DQS": 0.5156,
-      "HQI": 0.272,
-      "score": 27.2,
+      "bugCount": 33,
+      "fixedCount": 16,
+      "openBugCount": 17,
+      "TPR": 0.1734,
+      "BOR": 0.906,
+      "BFR": 0.4848,
+      "DQS": 0.6954,
+      "HQI": 0.3771,
+      "score": 37.7,
       "severityCounts": {
-        "Minor": 15,
-        "Major": 13
+        "Minor": 18,
+        "Major": 15
       },
       "issues": [
+        {
+          "id": "43373fbd-1951-80ad-b97b-e76a5a25912f",
+          "title": "",
+          "target": "[Hanpass]AU-BO",
+          "key": "hanpassaubo",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AU-BO-43373fbd195180adb97be76a5a25912f"
+        },
+        {
+          "id": "43373fbd-1951-805c-8b88-ce55db1c2de1",
+          "title": "",
+          "target": "[Hanpass]AU-BO",
+          "key": "hanpassaubo",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AU-BO-disable-43373fbd1951805c8b88ce55db1c2de1"
+        },
+        {
+          "id": "43373fbd-1951-8093-bb17-fd5ba28394e9",
+          "title": "",
+          "target": "[Hanpass]AU-BO",
+          "key": "hanpassaubo",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AU-BO-BO-id-43373fbd19518093bb17fd5ba28394e9"
+        },
+        {
+          "id": "43373fbd-1951-8024-b4a6-c722632a661d",
+          "title": "",
+          "target": "[Hanpass]AU-BO",
+          "key": "hanpassaubo",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AU-BO-43373fbd19518024b4a6c722632a661d"
+        },
+        {
+          "id": "43373fbd-1951-8007-bdf1-f83834039802",
+          "title": "",
+          "target": "[Hanpass]AU-BO",
+          "key": "hanpassaubo",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AU-BO-KYC-CDD-KYC-43373fbd19518007bdf1f83834039802"
+        },
         {
           "id": "43373fbd-1951-80d8-925d-e5a683f75936",
           "title": "",
@@ -89,7 +139,7 @@
           "title": "",
           "target": "[Hanpass]AU-FO",
           "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
+          "status": "완료 (Done)",
           "severity": "Minor",
           "priority": "보통",
           "url": "https://app.notion.com/p/AU-43373fbd19518078818ac4091f273acc"
@@ -139,7 +189,7 @@
           "title": "",
           "target": "[Hanpass]AU-FO",
           "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
+          "status": "개발 완료 (Dev Done)",
           "severity": "Major",
           "priority": "보통",
           "url": "https://app.notion.com/p/AU-AOS-43273fbd1951817bb332e80f8063b9bd"
@@ -159,7 +209,7 @@
           "title": "",
           "target": "[Hanpass]AU-FO",
           "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
+          "status": "개발 완료 (Dev Done)",
           "severity": "Minor",
           "priority": "보통",
           "url": "https://app.notion.com/p/AU-iOS-UI-43273fbd195181e1abf1db9a3bce0219"
@@ -189,7 +239,7 @@
           "title": "",
           "target": "[Hanpass]AU-FO",
           "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
+          "status": "개발 완료 (Dev Done)",
           "severity": "Major",
           "priority": "보통",
           "url": "https://app.notion.com/p/AU-iOS-43273fbd195181b9a373d56c4e4c5e59"
@@ -209,7 +259,7 @@
           "title": "",
           "target": "[Hanpass]AU-FO",
           "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
+          "status": "완료 (Done)",
           "severity": "Major",
           "priority": "보통",
           "url": "https://app.notion.com/p/AU-Bottom-Sheet-43273fbd1951811c8c28e07f25b9700e"
@@ -223,59 +273,9 @@
           "severity": "Minor",
           "priority": "보통",
           "url": "https://app.notion.com/p/AU-43273fbd195181b29cbaf741d4e7eb6a"
-        },
-        {
-          "id": "43273fbd-1951-81c9-8599-fd309e6b5bfe",
-          "title": "",
-          "target": "[Hanpass]AU-FO",
-          "key": "hanpassaufo",
-          "status": "개발 완료 (Dev Done)",
-          "severity": "Major",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AU-43273fbd195181c98599fd309e6b5bfe"
-        },
-        {
-          "id": "43273fbd-1951-8198-9e79-facdb6765447",
-          "title": "",
-          "target": "[Hanpass]AU-FO",
-          "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AU-43273fbd195181989e79facdb6765447"
-        },
-        {
-          "id": "43273fbd-1951-8167-bf95-eb207d5d4a56",
-          "title": "",
-          "target": "[Hanpass]AU-FO",
-          "key": "hanpassaufo",
-          "status": "등록 (Registered)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AU-AOS-SMS-43273fbd19518167bf95eb207d5d4a56"
-        },
-        {
-          "id": "43273fbd-1951-8171-afb6-e71e509ca915",
-          "title": "",
-          "target": "[Hanpass]AU-FO",
-          "key": "hanpassaufo",
-          "status": "처리중 (In Progress)",
-          "severity": "Minor",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AU-AOS-43273fbd19518171afb6e71e509ca915"
-        },
-        {
-          "id": "43273fbd-1951-8004-9350-d96b463f5a7f",
-          "title": "",
-          "target": "[Hanpass]AU-BO",
-          "key": "hanpassaubo",
-          "status": "배정 (Assigned)",
-          "severity": "Major",
-          "priority": "보통",
-          "url": "https://app.notion.com/p/AU-BO-43273fbd195180049350d96b463f5a7f"
         }
       ],
-      "calculatedAt": "2026-12-11T01:54:17.042948+00:00"
+      "calculatedAt": "2026-12-12T01:50:22.989757+00:00"
     },
     {
       "id": "41a73fbd-1951-8039-a833-e598123b95dc",
@@ -311,7 +311,7 @@
       "score": 48.5,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:18.106386+00:00"
+      "calculatedAt": "2026-12-12T01:50:23.711436+00:00"
     },
     {
       "id": "2ee73fbd-1951-80ea-9ad8-cfbd07f8fc01",
@@ -574,7 +574,7 @@
           "url": "https://app.notion.com/p/E-10-2fe73fbd195180f2b49cff794fc03054"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:56.280428+00:00"
+      "calculatedAt": "2026-12-12T01:48:59.277575+00:00"
     },
     {
       "id": "3f873fbd-1951-807b-b24f-f0c9a71c4768",
@@ -694,7 +694,167 @@
           "url": "https://app.notion.com/p/QR-41d73fbd1951805c9897e8681c6cfbd6"
         }
       ],
-      "calculatedAt": "2026-12-11T01:54:21.473480+00:00"
+      "calculatedAt": "2026-12-12T01:50:27.348884+00:00"
+    },
+    {
+      "id": "43073fbd-1951-804c-9d84-dce8a39aa811",
+      "category": "비정기 업데이트",
+      "name": "v6.0.10 테스트 케이스",
+      "project": "v6.0.10",
+      "key": "6010",
+      "progress": 0.8,
+      "status": "진행 중",
+      "date": "2026-12-11",
+      "url": "https://app.notion.com/p/v6-0-10-43073fbd1951804c9d84dce8a39aa811",
+      "lastEditedTime": "2026-12-11T08:16:00.000Z",
+      "testCaseBase": 54,
+      "executedCases": 52,
+      "tcCountSource": "notion_child_databases",
+      "tcDatabases": [
+        {
+          "id": "43073fbd-1951-8071-8c60-cb2fe100281e",
+          "title": "v6.0.10",
+          "rows": 3,
+          "caseCount": 54,
+          "executedCases": 52
+        }
+      ],
+      "bugCount": 12,
+      "fixedCount": 0,
+      "openBugCount": 10,
+      "TPR": 0.9704,
+      "BOR": 0.7692,
+      "BFR": 0.0,
+      "DQS": 0.3846,
+      "HQI": 0.5644,
+      "score": 56.4,
+      "severityCounts": {
+        "Major": 8,
+        "Minor": 4
+      },
+      "issues": [
+        {
+          "id": "43373fbd-1951-81e3-b880-e785ce82ccf0",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-43373fbd195181e3b880e785ce82ccf0"
+        },
+        {
+          "id": "43373fbd-1951-81d5-ac47-c904cff1af4a",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "처리중 (In Progress)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-Bottom-Sheet-43373fbd195181d5ac47c904cff1af4a"
+        },
+        {
+          "id": "43373fbd-1951-81d6-912a-d0aec3387d25",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/OS-43373fbd195181d6912ad0aec3387d25"
+        },
+        {
+          "id": "43373fbd-1951-8196-bc2b-f4e71f4ad902",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/43373fbd19518196bc2bf4e71f4ad902"
+        },
+        {
+          "id": "43373fbd-1951-818e-9151-c86b6e1c9616",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/iOS-43373fbd1951818e9151c86b6e1c9616"
+        },
+        {
+          "id": "43373fbd-1951-81bb-bd0f-faa70621ef1a",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/43373fbd195181bbbd0ffaa70621ef1a"
+        },
+        {
+          "id": "43373fbd-1951-81a4-9ed9-e9a85d135a9a",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-43373fbd195181a49ed9e9a85d135a9a"
+        },
+        {
+          "id": "43373fbd-1951-81aa-960d-e0bf2a6681ba",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-43373fbd195181aa960de0bf2a6681ba"
+        },
+        {
+          "id": "43373fbd-1951-81b8-9f2f-e8eb644f9c2c",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/AOS-NoSuchResources-iOS-43373fbd195181b89f2fe8eb644f9c2c"
+        },
+        {
+          "id": "43373fbd-1951-8112-adf7-f0548d1093dc",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/iOS-43373fbd19518112adf7f0548d1093dc"
+        },
+        {
+          "id": "43373fbd-1951-81ef-9222-daf7b078b815",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "QA 검증 -회귀 (QA Verification)",
+          "severity": "Minor",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/43373fbd195181ef9222daf7b078b815"
+        },
+        {
+          "id": "43073fbd-1951-8177-98cb-c106db721e35",
+          "title": "",
+          "target": "[Hanpass]v6.0.10",
+          "key": "6010",
+          "status": "등록 (Registered)",
+          "severity": "Major",
+          "priority": "보통",
+          "url": "https://app.notion.com/p/43073fbd1951817798cbc106db721e35"
+        }
+      ],
+      "calculatedAt": "2026-12-12T01:50:17.246761+00:00"
     },
     {
       "id": "42a73fbd-1951-8062-8793-fb68c4a99bd8",
@@ -934,7 +1094,7 @@
           "url": "https://app.notion.com/p/AOS-iOS-35f73fbd1951804bb448ea8107ecd99f"
         }
       ],
-      "calculatedAt": "2026-12-11T01:54:14.047030+00:00"
+      "calculatedAt": "2026-12-12T01:50:18.825397+00:00"
     },
     {
       "id": "2a973fbd-1951-8058-b6f1-fcfacaf0cad9",
@@ -1191,7 +1351,7 @@
           "url": "https://app.notion.com/p/AOS-2b673fbd19518045aeb4f2362b027726"
         }
       ],
-      "calculatedAt": "2026-12-11T01:53:55.281277+00:00"
+      "calculatedAt": "2026-12-12T01:50:01.452451+00:00"
     },
     {
       "id": "38873fbd-1951-8034-a945-e51d0690e711",
@@ -1432,7 +1592,7 @@
           "url": "https://app.notion.com/p/PIN-1-3bb73fbd195180dcb858ea010c421a0f"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:31.075772+00:00"
+      "calculatedAt": "2026-12-12T01:48:34.243807+00:00"
     },
     {
       "id": "37273fbd-1951-8011-bce2-cf5ae90c5fdc",
@@ -1694,7 +1854,7 @@
           "url": "https://app.notion.com/p/_9PAY-BS-KST-37573fbd19518010b56ac41adc6f53e2"
         }
       ],
-      "calculatedAt": "2026-12-11T01:54:45.218703+00:00"
+      "calculatedAt": "2026-12-12T01:50:53.531958+00:00"
     },
     {
       "id": "32c73fbd-1951-80a0-bc84-cd803d395f31",
@@ -1935,7 +2095,7 @@
           "url": "https://app.notion.com/p/AOS-Placeholder-iOS-33673fbd195180d8982fc6c3dcf864d6"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:40.626392+00:00"
+      "calculatedAt": "2026-12-12T01:48:44.800688+00:00"
     },
     {
       "id": "38a73fbd-1951-80e9-9be1-e04890e072af",
@@ -2065,7 +2225,7 @@
           "url": "https://app.notion.com/p/QR-35a73fbd195180c3a76efac7960739b8"
         }
       ],
-      "calculatedAt": "2026-12-11T01:54:41.356280+00:00"
+      "calculatedAt": "2026-12-12T01:50:49.679606+00:00"
     },
     {
       "id": "30373fbd-1951-80e7-8766-c38fb4b0466f",
@@ -2326,7 +2486,7 @@
           "url": "https://app.notion.com/p/iOS-2f773fbd1951804b860fcbe69bd83838"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:48.814103+00:00"
+      "calculatedAt": "2026-12-12T01:48:52.957852+00:00"
     },
     {
       "id": "2fc73fbd-1951-8007-97fe-c5174b72d1c6",
@@ -2455,7 +2615,7 @@
           "url": "https://app.notion.com/p/42973fbd1951811f9c61d33bb8ef3bd8"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:50.863936+00:00"
+      "calculatedAt": "2026-12-12T01:48:54.706386+00:00"
     },
     {
       "id": "40173fbd-1951-805a-b30f-d9d8ca284fa2",
@@ -2498,7 +2658,7 @@
       "score": 96.4,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:20.740589+00:00"
+      "calculatedAt": "2026-12-12T01:50:26.415235+00:00"
     },
     {
       "id": "33673fbd-1951-804e-9ae7-fc659890082c",
@@ -2740,7 +2900,7 @@
           "url": "https://app.notion.com/p/35a73fbd195180ba8952cd8be8c0a3a5"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:38.038873+00:00"
+      "calculatedAt": "2026-12-12T01:48:42.075936+00:00"
     },
     {
       "id": "2ca73fbd-1951-80d8-bfa7-c6355e8e7f2e",
@@ -3424,7 +3584,7 @@
           "url": "https://app.notion.com/p/2dc73fbd195180279098f793e1f70d65"
         }
       ],
-      "calculatedAt": "2026-12-11T01:53:53.242965+00:00"
+      "calculatedAt": "2026-12-12T01:49:58.945784+00:00"
     },
     {
       "id": "41773fbd-1951-803c-9d9d-f04ca9ff005b",
@@ -3665,7 +3825,7 @@
           "url": "https://app.notion.com/p/BI-38273fbd19518018a6f4cec057f849fd"
         }
       ],
-      "calculatedAt": "2026-12-11T01:54:18.770038+00:00"
+      "calculatedAt": "2026-12-12T01:50:24.425380+00:00"
     },
     {
       "id": "34473fbd-1951-8047-b5e6-fa06deb781fd",
@@ -3701,7 +3861,7 @@
       "score": 97.8,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:47.742910+00:00"
+      "calculatedAt": "2026-12-12T01:50:56.430475+00:00"
     },
     {
       "id": "40873fbd-1951-8025-803c-da7542739a49",
@@ -3737,7 +3897,7 @@
       "score": 98.2,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:19.519993+00:00"
+      "calculatedAt": "2026-12-12T01:50:25.273192+00:00"
     },
     {
       "id": "36c73fbd-1951-80c2-aaf2-cf31f285e92e",
@@ -3977,7 +4137,7 @@
           "url": "https://app.notion.com/p/38f73fbd19518012adbaf717f595af08"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:33.431475+00:00"
+      "calculatedAt": "2026-12-12T01:48:36.703302+00:00"
     },
     {
       "id": "38a73fbd-1951-803d-88dc-f7e991c80a60",
@@ -4020,7 +4180,7 @@
       "score": 99.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:52:29.322647+00:00"
+      "calculatedAt": "2026-12-12T01:48:33.536398+00:00"
     },
     {
       "id": "39473fbd-1951-8004-9244-f704f3c6a0be",
@@ -4261,7 +4421,7 @@
           "url": "https://app.notion.com/p/3a573fbd19518025b24bff9030e29d0c"
         }
       ],
-      "calculatedAt": "2026-12-11T01:52:27.437327+00:00"
+      "calculatedAt": "2026-12-12T01:48:32.092226+00:00"
     },
     {
       "id": "38073fbd-1951-803e-a1a4-ef7903e18b3c",
@@ -4297,7 +4457,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:42.002320+00:00"
+      "calculatedAt": "2026-12-12T01:50:50.433866+00:00"
     },
     {
       "id": "39573fbd-1951-8001-951f-d4250cba8b03",
@@ -4354,7 +4514,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:40.722678+00:00"
+      "calculatedAt": "2026-12-12T01:50:48.734164+00:00"
     },
     {
       "id": "39d73fbd-1951-80a7-bf46-f887eb7bae9b",
@@ -4390,7 +4550,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:34.631917+00:00"
+      "calculatedAt": "2026-12-12T01:50:42.526651+00:00"
     },
     {
       "id": "39e73fbd-1951-80a6-b59b-f4d099734168",
@@ -4426,7 +4586,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:33.339190+00:00"
+      "calculatedAt": "2026-12-12T01:50:40.616329+00:00"
     },
     {
       "id": "3a473fbd-1951-80a5-ae59-cd5cbe5ad571",
@@ -4462,7 +4622,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:32.271484+00:00"
+      "calculatedAt": "2026-12-12T01:50:39.198834+00:00"
     },
     {
       "id": "3b873fbd-1951-8071-9df7-ece48d9b6749",
@@ -4498,7 +4658,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:30.541366+00:00"
+      "calculatedAt": "2026-12-12T01:50:37.890923+00:00"
     },
     {
       "id": "3c573fbd-1951-8039-986d-e12757b5ce96",
@@ -4534,7 +4694,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:29.381358+00:00"
+      "calculatedAt": "2026-12-12T01:50:36.446668+00:00"
     },
     {
       "id": "3c873fbd-1951-806c-a6b1-e401e92674e7",
@@ -4570,7 +4730,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:28.324538+00:00"
+      "calculatedAt": "2026-12-12T01:50:35.592254+00:00"
     },
     {
       "id": "3cd73fbd-1951-8042-933e-c482cca53bc7",
@@ -4606,7 +4766,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:27.609882+00:00"
+      "calculatedAt": "2026-12-12T01:50:34.821314+00:00"
     },
     {
       "id": "3dc73fbd-1951-80a2-8464-f6e8eb30c4ac",
@@ -4663,7 +4823,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:26.942240+00:00"
+      "calculatedAt": "2026-12-12T01:50:33.921757+00:00"
     },
     {
       "id": "43073fbd-1951-8000-aa08-d4ab61e4e7f3",
@@ -4699,7 +4859,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:13.380824+00:00"
+      "calculatedAt": "2026-12-12T01:50:18.170176+00:00"
     },
     {
       "id": "2a073fbd-1951-807b-9f31-cf70707cf43d",
@@ -4896,7 +5056,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:54:12.651283+00:00"
+      "calculatedAt": "2026-12-12T01:50:16.566588+00:00"
     },
     {
       "id": "2ee73fbd-1951-802a-9b1e-cc35d83dce4d",
@@ -4939,7 +5099,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:52:52.953976+00:00"
+      "calculatedAt": "2026-12-12T01:48:56.838329+00:00"
     },
     {
       "id": "31b73fbd-1951-804b-aedf-df64d29c7307",
@@ -5017,7 +5177,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-11T01:52:44.600480+00:00"
+      "calculatedAt": "2026-12-12T01:48:48.770586+00:00"
     }
   ],
   "regularTrend": [
@@ -5095,17 +5255,17 @@
     }
   ],
   "summary": {
-    "projectCount": 35,
-    "issueCount": 765,
-    "testCaseCount": 27727,
-    "executedCaseCount": 24739,
-    "averageScore": 87.8,
-    "lowestScore": 27.2,
+    "projectCount": 36,
+    "issueCount": 782,
+    "testCaseCount": 27728,
+    "executedCaseCount": 24952,
+    "averageScore": 87.2,
+    "lowestScore": 37.7,
     "highestScore": 100.0
   },
   "sync": {
     "status": "partial",
-    "updatedCount": 35,
+    "updatedCount": 36,
     "errorCount": 1,
     "retainedCount": 0,
     "unavailableCount": 1
