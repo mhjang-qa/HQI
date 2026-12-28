@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:01:31.780333+00:00",
+  "generatedAt": "2026-12-28T19:23:13.665865+00:00",
   "source": "stored",
   "projects": [
     {
@@ -36,7 +36,7 @@
       "score": 48.5,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:00.815975+00:00"
+      "calculatedAt": "2026-12-28T19:22:46.757639+00:00"
     },
     {
       "id": "2ee73fbd-1951-80ea-9ad8-cfbd07f8fc01",
@@ -299,7 +299,7 @@
           "url": "https://app.notion.com/p/E-10-2fe73fbd195180f2b49cff794fc03054"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:38.557817+00:00"
+      "calculatedAt": "2026-12-28T19:21:32.272237+00:00"
     },
     {
       "id": "3f873fbd-1951-807b-b24f-f0c9a71c4768",
@@ -419,7 +419,7 @@
           "url": "https://app.notion.com/p/QR-41d73fbd1951805c9897e8681c6cfbd6"
         }
       ],
-      "calculatedAt": "2026-12-28T09:01:04.306096+00:00"
+      "calculatedAt": "2026-12-28T19:22:50.173088+00:00"
     },
     {
       "id": "42a73fbd-1951-8062-8793-fb68c4a99bd8",
@@ -659,7 +659,7 @@
           "url": "https://app.notion.com/p/AOS-iOS-35f73fbd1951804bb448ea8107ecd99f"
         }
       ],
-      "calculatedAt": "2026-12-28T09:00:56.878017+00:00"
+      "calculatedAt": "2026-12-28T19:22:42.749276+00:00"
     },
     {
       "id": "2a973fbd-1951-8058-b6f1-fcfacaf0cad9",
@@ -916,7 +916,7 @@
           "url": "https://app.notion.com/p/AOS-2b673fbd19518045aeb4f2362b027726"
         }
       ],
-      "calculatedAt": "2026-12-28T09:00:37.567185+00:00"
+      "calculatedAt": "2026-12-28T19:22:25.900278+00:00"
     },
     {
       "id": "38873fbd-1951-8034-a945-e51d0690e711",
@@ -1157,7 +1157,7 @@
           "url": "https://app.notion.com/p/PIN-1-3bb73fbd195180dcb858ea010c421a0f"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:16.339111+00:00"
+      "calculatedAt": "2026-12-28T19:21:09.718846+00:00"
     },
     {
       "id": "37273fbd-1951-8011-bce2-cf5ae90c5fdc",
@@ -1419,7 +1419,7 @@
           "url": "https://app.notion.com/p/_9PAY-BS-KST-37573fbd19518010b56ac41adc6f53e2"
         }
       ],
-      "calculatedAt": "2026-12-28T09:01:29.592046+00:00"
+      "calculatedAt": "2026-12-28T19:23:11.327627+00:00"
     },
     {
       "id": "42973fbd-1951-80db-998a-c2931bfc714a",
@@ -1696,7 +1696,7 @@
           "url": "https://app.notion.com/p/AU-KYC-UI-43973fbd195180239bdbd8acdd5601b3"
         }
       ],
-      "calculatedAt": "2026-12-28T09:01:00.019227+00:00"
+      "calculatedAt": "2026-12-28T19:22:46.157265+00:00"
     },
     {
       "id": "44473fbd-1951-8017-ac3a-edd5a475604c",
@@ -1739,7 +1739,7 @@
       "score": 78.8,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:00:54.719437+00:00"
+      "calculatedAt": "2026-12-28T19:22:40.818274+00:00"
     },
     {
       "id": "32c73fbd-1951-80a0-bc84-cd803d395f31",
@@ -1980,7 +1980,7 @@
           "url": "https://app.notion.com/p/AOS-Placeholder-iOS-33673fbd195180d8982fc6c3dcf864d6"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:25.614296+00:00"
+      "calculatedAt": "2026-12-28T19:21:18.471484+00:00"
     },
     {
       "id": "38a73fbd-1951-80e9-9be1-e04890e072af",
@@ -2110,7 +2110,7 @@
           "url": "https://app.notion.com/p/QR-35a73fbd195180c3a76efac7960739b8"
         }
       ],
-      "calculatedAt": "2026-12-28T09:01:24.134766+00:00"
+      "calculatedAt": "2026-12-28T19:23:08.015885+00:00"
     },
     {
       "id": "43073fbd-1951-804c-9d84-dce8a39aa811",
@@ -2270,7 +2270,7 @@
           "url": "https://app.notion.com/p/43073fbd1951817798cbc106db721e35"
         }
       ],
-      "calculatedAt": "2026-12-28T09:00:55.545671+00:00"
+      "calculatedAt": "2026-12-28T19:22:41.483709+00:00"
     },
     {
       "id": "30373fbd-1951-80e7-8766-c38fb4b0466f",
@@ -2531,7 +2531,7 @@
           "url": "https://app.notion.com/p/iOS-2f773fbd1951804b860fcbe69bd83838"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:32.708512+00:00"
+      "calculatedAt": "2026-12-28T19:21:26.076687+00:00"
     },
     {
       "id": "2fc73fbd-1951-8007-97fe-c5174b72d1c6",
@@ -2660,7 +2660,7 @@
           "url": "https://app.notion.com/p/42973fbd1951811f9c61d33bb8ef3bd8"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:34.534758+00:00"
+      "calculatedAt": "2026-12-28T19:21:27.860690+00:00"
     },
     {
       "id": "40173fbd-1951-805a-b30f-d9d8ca284fa2",
@@ -2703,7 +2703,7 @@
       "score": 96.4,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:03.510541+00:00"
+      "calculatedAt": "2026-12-28T19:22:49.592648+00:00"
     },
     {
       "id": "33673fbd-1951-804e-9ae7-fc659890082c",
@@ -2945,7 +2945,7 @@
           "url": "https://app.notion.com/p/35a73fbd195180ba8952cd8be8c0a3a5"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:23.331001+00:00"
+      "calculatedAt": "2026-12-28T19:21:16.185417+00:00"
     },
     {
       "id": "2ca73fbd-1951-80d8-bfa7-c6355e8e7f2e",
@@ -3629,7 +3629,7 @@
           "url": "https://app.notion.com/p/2dc73fbd195180279098f793e1f70d65"
         }
       ],
-      "calculatedAt": "2026-12-28T09:00:35.590586+00:00"
+      "calculatedAt": "2026-12-28T19:22:23.627278+00:00"
     },
     {
       "id": "41773fbd-1951-803c-9d9d-f04ca9ff005b",
@@ -3870,7 +3870,7 @@
           "url": "https://app.notion.com/p/BI-38273fbd19518018a6f4cec057f849fd"
         }
       ],
-      "calculatedAt": "2026-12-28T09:01:01.531066+00:00"
+      "calculatedAt": "2026-12-28T19:22:47.446804+00:00"
     },
     {
       "id": "34473fbd-1951-8047-b5e6-fa06deb781fd",
@@ -3906,7 +3906,7 @@
       "score": 97.8,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:31.774787+00:00"
+      "calculatedAt": "2026-12-28T19:23:13.660438+00:00"
     },
     {
       "id": "40873fbd-1951-8025-803c-da7542739a49",
@@ -3942,7 +3942,7 @@
       "score": 98.2,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:02.421491+00:00"
+      "calculatedAt": "2026-12-28T19:22:48.098936+00:00"
     },
     {
       "id": "36c73fbd-1951-80c2-aaf2-cf31f285e92e",
@@ -4182,7 +4182,7 @@
           "url": "https://app.notion.com/p/38f73fbd19518012adbaf717f595af08"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:18.773588+00:00"
+      "calculatedAt": "2026-12-28T19:21:12.187445+00:00"
     },
     {
       "id": "38a73fbd-1951-803d-88dc-f7e991c80a60",
@@ -4225,7 +4225,7 @@
       "score": 99.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T08:59:15.707910+00:00"
+      "calculatedAt": "2026-12-28T19:21:09.165395+00:00"
     },
     {
       "id": "39473fbd-1951-8004-9244-f704f3c6a0be",
@@ -4466,7 +4466,7 @@
           "url": "https://app.notion.com/p/3a573fbd19518025b24bff9030e29d0c"
         }
       ],
-      "calculatedAt": "2026-12-28T08:59:14.368026+00:00"
+      "calculatedAt": "2026-12-28T19:21:07.751243+00:00"
     },
     {
       "id": "38073fbd-1951-803e-a1a4-ef7903e18b3c",
@@ -4502,7 +4502,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:25.201529+00:00"
+      "calculatedAt": "2026-12-28T19:23:08.702902+00:00"
     },
     {
       "id": "39573fbd-1951-8001-951f-d4250cba8b03",
@@ -4559,7 +4559,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:23.467729+00:00"
+      "calculatedAt": "2026-12-28T19:23:07.334796+00:00"
     },
     {
       "id": "39d73fbd-1951-80a7-bf46-f887eb7bae9b",
@@ -4595,7 +4595,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:17.747073+00:00"
+      "calculatedAt": "2026-12-28T19:23:02.076504+00:00"
     },
     {
       "id": "39e73fbd-1951-80a6-b59b-f4d099734168",
@@ -4631,7 +4631,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:16.312550+00:00"
+      "calculatedAt": "2026-12-28T19:23:00.726489+00:00"
     },
     {
       "id": "3a473fbd-1951-80a5-ae59-cd5cbe5ad571",
@@ -4667,7 +4667,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:15.087061+00:00"
+      "calculatedAt": "2026-12-28T19:22:59.706847+00:00"
     },
     {
       "id": "3b873fbd-1951-8071-9df7-ece48d9b6749",
@@ -4703,7 +4703,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:13.800163+00:00"
+      "calculatedAt": "2026-12-28T19:22:58.492425+00:00"
     },
     {
       "id": "3c573fbd-1951-8039-986d-e12757b5ce96",
@@ -4739,7 +4739,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:12.433384+00:00"
+      "calculatedAt": "2026-12-28T19:22:57.600154+00:00"
     },
     {
       "id": "3c873fbd-1951-806c-a6b1-e401e92674e7",
@@ -4775,7 +4775,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:11.638665+00:00"
+      "calculatedAt": "2026-12-28T19:22:56.734025+00:00"
     },
     {
       "id": "3cd73fbd-1951-8042-933e-c482cca53bc7",
@@ -4811,7 +4811,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:10.971051+00:00"
+      "calculatedAt": "2026-12-28T19:22:56.102753+00:00"
     },
     {
       "id": "3dc73fbd-1951-80a2-8464-f6e8eb30c4ac",
@@ -4868,7 +4868,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:01:10.271319+00:00"
+      "calculatedAt": "2026-12-28T19:22:55.581035+00:00"
     },
     {
       "id": "43073fbd-1951-8000-aa08-d4ab61e4e7f3",
@@ -4904,7 +4904,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:00:56.211454+00:00"
+      "calculatedAt": "2026-12-28T19:22:42.115478+00:00"
     },
     {
       "id": "2a073fbd-1951-807b-9f31-cf70707cf43d",
@@ -5101,7 +5101,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T09:00:53.463252+00:00"
+      "calculatedAt": "2026-12-28T19:22:39.766819+00:00"
     },
     {
       "id": "2ee73fbd-1951-802a-9b1e-cc35d83dce4d",
@@ -5144,7 +5144,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T08:59:36.453322+00:00"
+      "calculatedAt": "2026-12-28T19:21:30.224268+00:00"
     },
     {
       "id": "31b73fbd-1951-804b-aedf-df64d29c7307",
@@ -5222,7 +5222,7 @@
       "score": 100.0,
       "severityCounts": {},
       "issues": [],
-      "calculatedAt": "2026-12-28T08:59:29.150650+00:00"
+      "calculatedAt": "2026-12-28T19:21:21.940834+00:00"
     }
   ],
   "regularTrend": [
